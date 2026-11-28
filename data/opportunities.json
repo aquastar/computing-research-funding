@@ -1,18 +1,5 @@
 [
  {
-  "sponsor": "Mercor",
-  "program": "AI Research Fund Grants Benchmarks and Economics of AI (issued 2026-09 and 10)",
-  "category": "Industry",
-  "deadline": "2026-11-27 11:59 PM PT",
-  "next_deadline": "2026-11-27",
-  "status": "open",
-  "award": "Tiers under $50K, $200K, $500K",
-  "summary": "A company programme.",
-  "eligibility": "",
-  "link": "https://jobs.ashbyhq.com/mercor/e1f6792d-1aae-4c2e-8edb-e2b91343dbb5",
-  "first_seen": "2026-11-20"
- },
- {
   "sponsor": "Rockefeller Foundation, OpenAI Foundation",
   "program": "Cities Deliver AI Solutions for Public Services (limited 2 per institution)",
   "category": "Foundation",
@@ -3742,6 +3729,19 @@
   "eligibility": "",
   "link": "https://www.mathworks.com/academia/research/call-for-research-proposals.html",
   "first_seen": "2026-10-23"
+ },
+ {
+  "sponsor": "Mercor",
+  "program": "AI Research Fund Grants Benchmarks and Economics of AI (issued 2026-09 and 10)",
+  "category": "Industry",
+  "deadline": "2026-11-27 11:59 PM PT",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Tiers under $50K, $200K, $500K",
+  "summary": "A company programme.",
+  "eligibility": "",
+  "link": "https://jobs.ashbyhq.com/mercor/e1f6792d-1aae-4c2e-8edb-e2b91343dbb5",
+  "first_seen": "2026-11-20"
  },
  {
   "sponsor": "Mozilla Foundation",
