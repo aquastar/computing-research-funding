@@ -1,18 +1,5 @@
 [
  {
-  "sponsor": "Rockefeller Foundation, OpenAI Foundation",
-  "program": "Cities Deliver AI Solutions for Public Services (limited 2 per institution)",
-  "category": "Foundation",
-  "deadline": "Round 1 2026-11-29",
-  "next_deadline": "2026-11-29",
-  "status": "open",
-  "award": "$500K to $2M per grant, 24 months",
-  "summary": "A private foundation grant.",
-  "eligibility": "",
-  "link": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
-  "first_seen": "2026-10-23"
- },
- {
   "sponsor": "AFRL RI",
   "program": "Knowledge Discovery BAA FA8750-24-S-7006",
   "category": "Federal",
@@ -4249,6 +4236,19 @@
   "eligibility": "",
   "link": "https://www.rit.edu/srs/internal-funding-opportunities",
   "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "Rockefeller Foundation, OpenAI Foundation",
+  "program": "Cities Deliver AI Solutions for Public Services (limited 2 per institution)",
+  "category": "Foundation",
+  "deadline": "Round 1 2026-11-29",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$500K to $2M per grant, 24 months",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://www.rockefellerfoundation.org/cities-deliver-ai-solutions-for-public-services/",
+  "first_seen": "2026-10-23"
  },
  {
   "sponsor": "Russell Sage Foundation",
