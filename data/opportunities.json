@@ -1,83 +1,5 @@
 [
  {
-  "sponsor": "AFRL RI",
-  "program": "Knowledge Discovery BAA FA8750-24-S-7006",
-  "category": "Federal",
-  "deadline": "FY27 white paper 2026-11-30",
-  "next_deadline": "2026-11-30",
-  "status": "open",
-  "award": "$3M to $35M per award typical, up to 48 months (FY27 about $20M)",
-  "summary": "A standing call across the office's whole portfolio, white paper first.",
-  "eligibility": "",
-  "link": "https://govcontractfinder.com/contracts/automated-processes-for-knowledge-discovery-and-information--FA875024S7006",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "AFRL RI",
-  "program": "ATA-AI BAA FA8750-24-S-7004 Amd 5 (unverified)",
-  "category": "Federal",
-  "deadline": "FY27 white paper 2026-11-30",
-  "next_deadline": "2026-11-30",
-  "status": "open",
-  "award": "$1M to $10M per award typical, up to 48 months (FY27 about $20M)",
-  "summary": "A standing call across the office's whole portfolio, white paper first.",
-  "eligibility": "",
-  "link": "https://www.bwcoconsulting.com/fod/afrl-ata-ai-baa-fa8750-24-s-7004",
-  "first_seen": "2026-11-02"
- },
- {
-  "sponsor": "ARPA-H",
-  "program": "SURPASS ARPA-H-SOL-26-164",
-  "category": "Federal",
-  "deadline": "Solution Summary 2026-11-30",
-  "next_deadline": "2026-11-30",
-  "status": "open",
-  "award": "Not stated, multiple OT awards, 5 years (24 month Stage I plus 36 month Stage II)",
-  "summary": "An ARPA-H solicitation, judged on a short solution summary first.",
-  "eligibility": "",
-  "link": "https://arpa-h.gov/explore-funding/programs/surpass",
-  "first_seen": "2026-10-09"
- },
- {
-  "sponsor": "DARPA IPTO",
-  "program": "RFI FLASH DARPA-SN-27-17",
-  "category": "Federal",
-  "deadline": "2026-11-30",
-  "next_deadline": "2026-11-30",
-  "status": "open",
-  "award": "N/a (RFI)",
-  "summary": "A request for comment, not a funding call.",
-  "eligibility": "",
-  "link": "https://sam.gov/opp/e4ea14eef4df480ea295f13b6b2159ea/view",
-  "first_seen": "2026-11-06"
- },
- {
-  "sponsor": "DOJ NIJ",
-  "program": "Elder Abuse O-NIJ-2026-172804, Gangs O-NIJ-2026-172806, Drones O-NIJ-2026-172805",
-  "category": "",
-  "deadline": "2026-11-30",
-  "next_deadline": "2026-11-30",
-  "status": "open",
-  "award": "",
-  "summary": "",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/a7a290db-16f3-4dde-a454-1edd1ac0dd55",
-  "first_seen": "2026-10-23"
- },
- {
-  "sponsor": "Research!America",
-  "program": "Public Engagement Content Awards and Civic Engagement Microgrants",
-  "category": "Nonprofit",
-  "deadline": "2026-11-30 4 PM ET",
-  "next_deadline": "2026-11-30",
-  "status": "open",
-  "award": "",
-  "summary": "A nonprofit grant.",
-  "eligibility": "",
-  "link": "https://www.researchamerica.org/civic-science/",
-  "first_seen": "2026-11-06"
- },
- {
   "sponsor": "APS",
   "program": "Franklin Research Grants",
   "category": "Nonprofit",
@@ -3134,6 +3056,19 @@
  },
  {
   "sponsor": "AFRL RI",
+  "program": "Knowledge Discovery BAA FA8750-24-S-7006",
+  "category": "Federal",
+  "deadline": "FY27 white paper 2026-11-30",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$3M to $35M per award typical, up to 48 months (FY27 about $20M)",
+  "summary": "A standing call across the office's whole portfolio, white paper first.",
+  "eligibility": "",
+  "link": "https://govcontractfinder.com/contracts/automated-processes-for-knowledge-discovery-and-information--FA875024S7006",
+  "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "AFRL RI",
   "program": "Targeting Operations and Analytics Development BAA FA875025S7002 (unverified)",
   "category": "Federal",
   "deadline": "FY27 white paper 2026-11-01",
@@ -3144,6 +3079,19 @@
   "eligibility": "",
   "link": "https://govcontractfinder.com/contracts/targeting-operations-and-analytics-development-fa875025s7002",
   "first_seen": "2026-10-26"
+ },
+ {
+  "sponsor": "AFRL RI",
+  "program": "ATA-AI BAA FA8750-24-S-7004 Amd 5 (unverified)",
+  "category": "Federal",
+  "deadline": "FY27 white paper 2026-11-30",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$1M to $10M per award typical, up to 48 months (FY27 about $20M)",
+  "summary": "A standing call across the office's whole portfolio, white paper first.",
+  "eligibility": "",
+  "link": "https://www.bwcoconsulting.com/fod/afrl-ata-ai-baa-fa8750-24-s-7004",
+  "first_seen": "2026-11-02"
  },
  {
   "sponsor": "AIMO",
@@ -3342,6 +3290,19 @@
  },
  {
   "sponsor": "ARPA-H",
+  "program": "SURPASS ARPA-H-SOL-26-164",
+  "category": "Federal",
+  "deadline": "Solution Summary 2026-11-30",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Not stated, multiple OT awards, 5 years (24 month Stage I plus 36 month Stage II)",
+  "summary": "An ARPA-H solicitation, judged on a short solution summary first.",
+  "eligibility": "",
+  "link": "https://arpa-h.gov/explore-funding/programs/surpass",
+  "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "ARPA-H",
   "program": "UNIQUE ARPA-H-SOL-26-162",
   "category": "Federal",
   "deadline": "Solution Summary 2026-10-29",
@@ -3510,6 +3471,19 @@
   "first_seen": "2026-11-02"
  },
  {
+  "sponsor": "DARPA IPTO",
+  "program": "RFI FLASH DARPA-SN-27-17",
+  "category": "Federal",
+  "deadline": "2026-11-30",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "N/a (RFI)",
+  "summary": "A request for comment, not a funding call.",
+  "eligibility": "",
+  "link": "https://sam.gov/opp/e4ea14eef4df480ea295f13b6b2159ea/view",
+  "first_seen": "2026-11-06"
+ },
+ {
   "sponsor": "DoD",
   "program": "FY2027 MURI N0001426SF002",
   "category": "Federal",
@@ -3547,6 +3521,19 @@
   "eligibility": "",
   "link": "https://science.osti.gov/grants/FOAs/FOAs/2027/DE-FOA-0003673",
   "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "DOJ NIJ",
+  "program": "Elder Abuse O-NIJ-2026-172804, Gangs O-NIJ-2026-172806, Drones O-NIJ-2026-172805",
+  "category": "",
+  "deadline": "2026-11-30",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/a7a290db-16f3-4dde-a454-1edd1ac0dd55",
+  "first_seen": "2026-10-23"
  },
  {
   "sponsor": "DOJ NIJ",
@@ -4210,6 +4197,19 @@
   "eligibility": "",
   "link": "https://rescorp.org/2026/08/team-science-focus-of-new-rcsa-funding-program/",
   "first_seen": "2026-10-16"
+ },
+ {
+  "sponsor": "Research!America",
+  "program": "Public Engagement Content Awards and Civic Engagement Microgrants",
+  "category": "Nonprofit",
+  "deadline": "2026-11-30 4 PM ET",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "A nonprofit grant.",
+  "eligibility": "",
+  "link": "https://www.researchamerica.org/civic-science/",
+  "first_seen": "2026-11-06"
  },
  {
   "sponsor": "Retirement Research Foundation",

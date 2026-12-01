@@ -1,8 +1,8 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **150 open now, 89 rolling**, out of
-335 tracked, plus a watchlist of 276 funders checked on every sweep.
+industry, swept twice a week. **144 open now, 89 rolling**, out of
+335 tracked, plus a watchlist of 279 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
 
@@ -10,18 +10,12 @@ industry, swept twice a week. **150 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-11-30 (brief of 2026-11-27). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-01 (brief of 2026-11-27). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-11-30 | AFRL RI | [Knowledge Discovery BAA FA8750-24-S-7006](https://govcontractfinder.com/contracts/automated-processes-for-knowledge-discovery-and-information--FA875024S7006) | Federal | $3M to $35M per award typical, up to 48 months (FY27 about $20M) |
-| 2026-11-30 | AFRL RI | [ATA-AI BAA FA8750-24-S-7004 Amd 5 (unverified)](https://www.bwcoconsulting.com/fod/afrl-ata-ai-baa-fa8750-24-s-7004) | Federal | $1M to $10M per award typical, up to 48 months (FY27 about $20M) |
-| 2026-11-30 | ARPA-H | [SURPASS ARPA-H-SOL-26-164](https://arpa-h.gov/explore-funding/programs/surpass) | Federal | Not stated, multiple OT awards, 5 years (24 month Stage I plus 36 month Stage II) |
-| 2026-11-30 | DARPA IPTO | [RFI FLASH DARPA-SN-27-17](https://sam.gov/opp/e4ea14eef4df480ea295f13b6b2159ea/view) | Federal | N/a (RFI) |
-| 2026-11-30 | DOJ NIJ | [Elder Abuse O-NIJ-2026-172804, Gangs O-NIJ-2026-172806, Drones O-NIJ-2026-172805](https://simpler.grants.gov/opportunity/a7a290db-16f3-4dde-a454-1edd1ac0dd55) |  |  |
-| 2026-11-30 | Research!America | [Public Engagement Content Awards and Civic Engagement Microgrants](https://www.researchamerica.org/civic-science/) | Nonprofit |  |
 | 2026-12-01 | APS | [Franklin Research Grants](https://www.amphilsoc.org/grants/franklin-research-grants) | Nonprofit | Up to $7K |
 | 2026-12-01 | ARIA | [Robot Dexterity Benchmarks Standards RFP](https://aria.org.uk/opportunity-spaces/adaptive-machines/robot-dexterity/funding) | Public (non-US) | Up to GBP 3M per project, up to 24 months |
 | 2026-12-01 | DARPA | [D2 Documentation and Decision Support Sprint (launched 2026-09-11)](https://www.darpa.mil/research/challenges/d2) | Federal | Pool $1M, 2 tracks |

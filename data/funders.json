@@ -2206,5 +2206,29 @@
   "link_verified": true,
   "cycle": "Rolling",
   "access": "open"
+ },
+ {
+  "funder": "Kim & Glen Campbell Foundation",
+  "category": "health_accessibility",
+  "link": "https://kim-glen-campbell-foundation.squarespace.com/grants-projects",
+  "link_verified": true,
+  "cycle": "Irregular",
+  "access": "unknown"
+ },
+ {
+  "funder": "Edward Mallinckrodt Jr. Foundation",
+  "category": "foundation_general",
+  "link": "https://www.mallinckrodtfoundation.org",
+  "link_verified": false,
+  "cycle": "Annual, internal deadline in spring and due around Jul 1",
+  "access": "limited_submission"
+ },
+ {
+  "funder": "Gordon and Betty Moore Foundation",
+  "category": "foundation_general",
+  "link": "https://www.moore.org/",
+  "link_verified": true,
+  "cycle": "Unknown",
+  "access": "unknown"
  }
 ]
