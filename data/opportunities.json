@@ -1,109 +1,5 @@
 [
  {
-  "sponsor": "APS",
-  "program": "Franklin Research Grants",
-  "category": "Nonprofit",
-  "deadline": "2026-12-01",
-  "next_deadline": "2026-12-01",
-  "status": "open",
-  "award": "Up to $7K",
-  "summary": "A nonprofit grant.",
-  "eligibility": "",
-  "link": "https://www.amphilsoc.org/grants/franklin-research-grants",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "ARIA",
-  "program": "Robot Dexterity Benchmarks Standards RFP",
-  "category": "Public (non-US)",
-  "deadline": "2026-12-01",
-  "next_deadline": "2026-12-01",
-  "status": "open",
-  "award": "Up to GBP 3M per project, up to 24 months",
-  "summary": "An open call, with the funder setting the topic.",
-  "eligibility": "",
-  "link": "https://aria.org.uk/opportunity-spaces/adaptive-machines/robot-dexterity/funding",
-  "first_seen": "2026-10-16"
- },
- {
-  "sponsor": "DARPA",
-  "program": "D2 Documentation and Decision Support Sprint (launched 2026-09-11)",
-  "category": "Federal",
-  "deadline": "Part 2 qualification 2026-12-01, final 2027-03-01 5 PM ET",
-  "next_deadline": "2026-12-01",
-  "status": "open",
-  "award": "Pool $1M, 2 tracks",
-  "summary": "A federal research call.",
-  "eligibility": "",
-  "link": "https://www.darpa.mil/research/challenges/d2",
-  "first_seen": "2026-11-20"
- },
- {
-  "sponsor": "DARPA STO",
-  "program": "Unison DARPA-PS-27-06",
-  "category": "Federal",
-  "deadline": "2026-12-01 5 PM ET",
-  "next_deadline": "2026-12-01",
-  "status": "open",
-  "award": "Not stated, multiple OT awards, 30 months (two 15 month phases)",
-  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
-  "eligibility": "",
-  "link": "https://sam.gov/",
-  "first_seen": "2026-11-06"
- },
- {
-  "sponsor": "ICASSP 2027",
-  "program": "GC-11 EEG-sAAD",
-  "category": "Nonprofit",
-  "deadline": "submission 2026-12-01",
-  "next_deadline": "2026-12-01",
-  "status": "open",
-  "award": "Unverified (Codabench bot wall)",
-  "summary": "A nonprofit grant.",
-  "eligibility": "",
-  "link": "https://www.codabench.org/competitions/17856/",
-  "first_seen": "2026-11-02"
- },
- {
-  "sponsor": "Mellon, McKnight",
-  "program": "Emerging Faculty Leaders, Scholar Awards (unverified)",
-  "category": "University",
-  "deadline": "2026-12-01, 2026-11-03",
-  "next_deadline": "2026-12-01",
-  "status": "open",
-  "award": "Mellon $20K stipend, 1 year (humanities and social sciences only), McKnight $225K over 3 years",
-  "summary": "An internal university programme.",
-  "eligibility": "",
-  "link": "https://research.fas.harvard.edu/current-opportunities",
-  "first_seen": "2026-10-16"
- },
- {
-  "sponsor": "Simons Foundation",
-  "program": "Utilizing the Full Power of Empire AI RFA",
-  "category": "Foundation",
-  "deadline": "2026-12-01",
-  "next_deadline": "2026-12-01",
-  "status": "open",
-  "award": "",
-  "summary": "A private foundation grant.",
-  "eligibility": "",
-  "link": "https://www.simonsfoundation.org/funding/utilizing-the-full-power-of-empire-ai-2027/",
-  "first_seen": "2026-10-09"
- },
- {
-  "sponsor": "Simons Foundation",
-  "program": "Math+AI Institutes 2027 (unverified) and SPARK Research Match",
-  "category": "Foundation",
-  "deadline": "2026-12-01, 2026-12-31",
-  "next_deadline": "2026-12-01",
-  "status": "open",
-  "award": "Math+AI up to $500K over 2 years, up to 5 awards (institutes only), SPARK $10K participant incentives per study",
-  "summary": "A private foundation grant.",
-  "eligibility": "",
-  "link": "https://www.simonsfoundation.org/funding-opportunities/",
-  "first_seen": "2026-10-23"
- },
- {
   "sponsor": "ARPA-H",
   "program": "SPECTRA ARPA-H-SOL-26-163",
   "category": "Federal",
@@ -752,6 +648,19 @@
   "eligibility": "",
   "link": "https://clas-semeval2027.github.io/clas.semeval2027/task/",
   "first_seen": "2026-10-27"
+ },
+ {
+  "sponsor": "Simons Foundation",
+  "program": "Math+AI Institutes 2027 (unverified) and SPARK Research Match",
+  "category": "Foundation",
+  "deadline": "2026-12-01, 2026-12-31",
+  "next_deadline": "2026-12-31",
+  "status": "open",
+  "award": "Math+AI up to $500K over 2 years, up to 5 awards (institutes only), SPARK $10K participant incentives per study",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://www.simonsfoundation.org/funding-opportunities/",
+  "first_seen": "2026-10-23"
  },
  {
   "sponsor": "USACE ERDC",
@@ -1454,6 +1363,19 @@
   "eligibility": "",
   "link": "https://www.usa.gov/challenges/documentation-decision-support",
   "first_seen": "2026-10-16"
+ },
+ {
+  "sponsor": "DARPA",
+  "program": "D2 Documentation and Decision Support Sprint (launched 2026-09-11)",
+  "category": "Federal",
+  "deadline": "Part 2 qualification 2026-12-01, final 2027-03-01 5 PM ET",
+  "next_deadline": "2027-03-01",
+  "status": "open",
+  "award": "Pool $1M, 2 tracks",
+  "summary": "A federal research call.",
+  "eligibility": "",
+  "link": "https://www.darpa.mil/research/challenges/d2",
+  "first_seen": "2026-11-20"
  },
  {
   "sponsor": "Navy NAWCTSD",
@@ -3198,6 +3120,19 @@
   "first_seen": "2026-10-23"
  },
  {
+  "sponsor": "APS",
+  "program": "Franklin Research Grants",
+  "category": "Nonprofit",
+  "deadline": "2026-12-01",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $7K",
+  "summary": "A nonprofit grant.",
+  "eligibility": "",
+  "link": "https://www.amphilsoc.org/grants/franklin-research-grants",
+  "first_seen": "2026-10-14"
+ },
+ {
   "sponsor": "ARC Prize Foundation",
   "program": "ARC Prize 2026 incl Paper Prize",
   "category": "Foundation",
@@ -3248,6 +3183,19 @@
   "eligibility": "",
   "link": "https://aria.org.uk/opportunity-spaces/programmable-physiology/precision-mitochondria/funding",
   "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "ARIA",
+  "program": "Robot Dexterity Benchmarks Standards RFP",
+  "category": "Public (non-US)",
+  "deadline": "2026-12-01",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to GBP 3M per project, up to 24 months",
+  "summary": "An open call, with the funder setting the topic.",
+  "eligibility": "",
+  "link": "https://aria.org.uk/opportunity-spaces/adaptive-machines/robot-dexterity/funding",
+  "first_seen": "2026-10-16"
  },
  {
   "sponsor": "Arnold Ventures",
@@ -3484,6 +3432,19 @@
   "first_seen": "2026-11-06"
  },
  {
+  "sponsor": "DARPA STO",
+  "program": "Unison DARPA-PS-27-06",
+  "category": "Federal",
+  "deadline": "2026-12-01 5 PM ET",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Not stated, multiple OT awards, 30 months (two 15 month phases)",
+  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
+  "eligibility": "",
+  "link": "https://sam.gov/",
+  "first_seen": "2026-11-06"
+ },
+ {
   "sponsor": "DoD",
   "program": "FY2027 MURI N0001426SF002",
   "category": "Federal",
@@ -3640,6 +3601,19 @@
   "first_seen": "2026-10-14"
  },
  {
+  "sponsor": "ICASSP 2027",
+  "program": "GC-11 EEG-sAAD",
+  "category": "Nonprofit",
+  "deadline": "submission 2026-12-01",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Unverified (Codabench bot wall)",
+  "summary": "A nonprofit grant.",
+  "eligibility": "",
+  "link": "https://www.codabench.org/competitions/17856/",
+  "first_seen": "2026-11-02"
+ },
+ {
   "sponsor": "IMLS",
   "program": "NLG-LIBRARIES-FY27, NLG-M-FY27, LB21-FY27",
   "category": "",
@@ -3703,6 +3677,19 @@
   "eligibility": "",
   "link": "https://www.mathworks.com/academia/research/call-for-research-proposals.html",
   "first_seen": "2026-10-23"
+ },
+ {
+  "sponsor": "Mellon, McKnight",
+  "program": "Emerging Faculty Leaders, Scholar Awards (unverified)",
+  "category": "University",
+  "deadline": "2026-12-01, 2026-11-03",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Mellon $20K stipend, 1 year (humanities and social sciences only), McKnight $225K over 3 years",
+  "summary": "An internal university programme.",
+  "eligibility": "",
+  "link": "https://research.fas.harvard.edu/current-opportunities",
+  "first_seen": "2026-10-16"
  },
  {
   "sponsor": "Mercor",
@@ -4262,6 +4249,19 @@
   "eligibility": "",
   "link": "https://www.russellsage.org/how-to-apply",
   "first_seen": "2026-10-16"
+ },
+ {
+  "sponsor": "Simons Foundation",
+  "program": "Utilizing the Full Power of Empire AI RFA",
+  "category": "Foundation",
+  "deadline": "2026-12-01",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://www.simonsfoundation.org/funding/utilizing-the-full-power-of-empire-ai-2027/",
+  "first_seen": "2026-10-09"
  },
  {
   "sponsor": "Simons Foundation",

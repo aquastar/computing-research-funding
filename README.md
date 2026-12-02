@@ -1,7 +1,7 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **144 open now, 89 rolling**, out of
+industry, swept twice a week. **138 open now, 89 rolling**, out of
 335 tracked, plus a watchlist of 279 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
@@ -10,20 +10,12 @@ industry, swept twice a week. **144 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-01 (brief of 2026-11-27). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-02 (brief of 2026-11-27). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-01 | APS | [Franklin Research Grants](https://www.amphilsoc.org/grants/franklin-research-grants) | Nonprofit | Up to $7K |
-| 2026-12-01 | ARIA | [Robot Dexterity Benchmarks Standards RFP](https://aria.org.uk/opportunity-spaces/adaptive-machines/robot-dexterity/funding) | Public (non-US) | Up to GBP 3M per project, up to 24 months |
-| 2026-12-01 | DARPA | [D2 Documentation and Decision Support Sprint (launched 2026-09-11)](https://www.darpa.mil/research/challenges/d2) | Federal | Pool $1M, 2 tracks |
-| 2026-12-01 | DARPA STO | [Unison DARPA-PS-27-06](https://sam.gov/) | Federal | Not stated, multiple OT awards, 30 months (two 15 month phases) |
-| 2026-12-01 | ICASSP 2027 | [GC-11 EEG-sAAD](https://www.codabench.org/competitions/17856/) | Nonprofit | Unverified (Codabench bot wall) |
-| 2026-12-01 | Mellon, McKnight | [Emerging Faculty Leaders, Scholar Awards (unverified)](https://research.fas.harvard.edu/current-opportunities) | University | Mellon $20K stipend, 1 year (humanities and social sciences only), McKnight $225K over 3 years |
-| 2026-12-01 | Simons Foundation | [Utilizing the Full Power of Empire AI RFA](https://www.simonsfoundation.org/funding/utilizing-the-full-power-of-empire-ai-2027/) | Foundation |  |
-| 2026-12-01 | Simons Foundation | [Math+AI Institutes 2027 (unverified) and SPARK Research Match](https://www.simonsfoundation.org/funding-opportunities/) | Foundation | Math+AI up to $500K over 2 years, up to 5 awards (institutes only), SPARK $10K participant incentives per study |
 | 2026-12-02 | ARPA-H | [SPECTRA ARPA-H-SOL-26-163](https://arpa-h.gov/explore-funding/programs/spectra) | Federal |  |
 | 2026-12-02 | Blavatnik | [National Awards 2027 (limited, unverified)](https://blavatnikawards.org/) | Foundation | Laureate $250K unrestricted, Finalists $15K, per category |
 | 2026-12-02 | NSF | [Expeditions NSF 26-525](https://www.nsf.gov/funding/opportunities/expeditions-expeditions-computing/nsf26-525/solicitation) | Federal | Up to $15M over 7 years, 2 to 4 awards |
@@ -74,6 +66,7 @@ Last synced 2026-12-01 (brief of 2026-11-27). Entries marked unverified were not
 | 2026-12-31 | Microsoft AI Economy Institute | [AIEI Cohort 4 Open Call AI and Jobs](https://www.microsoft.com/en-us/research/group/aiei/aiei-open-call-4/) | Industry | $75K research gift per award plus travel ($7.5K US), about 12 months |
 | 2026-12-31 | ONR | [Long Range BAA N0001425SB001](https://www.onr.navy.mil/work-with-us/funding-opportunities/fy25-long-range-broad-agency-announcement-baa-navy-and-marine) | Federal |  |
 | 2026-12-31 | SemEval 2027 | [Task 7 CLaS Cross Lingual Alignment and Steering, and Task 3 Semantic Change](https://clas-semeval2027.github.io/clas.semeval2027/task/) | Industry | No cash pool stated, CLaS gives awards to the 1st place system in each ranking (form not stated), Task 3 states no prize |
+| 2026-12-31 | Simons Foundation | [Math+AI Institutes 2027 (unverified) and SPARK Research Match](https://www.simonsfoundation.org/funding-opportunities/) | Foundation | Math+AI up to $500K over 2 years, up to 5 awards (institutes only), SPARK $10K participant incentives per study |
 | 2027-01-01 | USACE ERDC | [ERDC BAA W912HZ26S0001](https://simpler.grants.gov/opportunity/98696099-8a71-4a7c-8e2d-1dfcf3817f75) |  | Not stated (BAA gives no figure, grants.gov ceiling is a $999,999,999 placeholder) |
 | 2027-01-04 | AFRL RI Griffiss | [Visiting Faculty Research Program FY27](https://griffissinstitute.org/) | Federal | Unverified (stipend not on Griffiss page, AFRL topics PDF 403), 8 to 12 week summer tour |
 | 2027-01-04 | NSF | [Major Research Instrumentation MRI NSF 27-500 (published 2026-11-06, no per-org limit)](https://www.nsf.gov/funding/opportunities/mri-major-research-instrumentation-program/nsf27-500/solicitation) | Federal | $100K to $4M per award (lower minimum for mathematics and non-PhD institutions), up to 3 years acquisition or 5 years development, about 60 awards |
@@ -128,6 +121,7 @@ Last synced 2026-12-01 (brief of 2026-11-27). Entries marked unverified were not
 | 2027-02-19 | AFOSR and Taiwan NSTC | [Frontiers in Materials and Nanostructures FA955027S0002](https://simpler.grants.gov/opportunity/d08645c9-6162-453f-84dc-92d4614dc711) | Federal | $150K to $450K |
 | 2027-02-26 | DOC EDA | [FY2027 Build to Scale EDA-B2S-2027 (posted 2026-11-20, IHE needs state or local support, low)](https://simpler.grants.gov/search?query=EDA-B2S-2027) |  | Up to $1M (36 months) or $7M (48 months), 1:1 match |
 | 2027-03-01 | DARPA | [D2 Sprint prize](https://www.usa.gov/challenges/documentation-decision-support) | Federal |  |
+| 2027-03-01 | DARPA | [D2 Documentation and Decision Support Sprint (launched 2026-09-11)](https://www.darpa.mil/research/challenges/d2) | Federal | Pool $1M, 2 tracks |
 | 2027-03-01 | Navy NAWCTSD | [Marine Corps Wargaming Prize Challenge (issued 2026-11-02, US citizens only)](https://centralfloridatechgrove.org/marine-corps-wargaming-prize-challenge/) | Nonprofit |  |
 | 2027-03-01 | NIH Common Fund | [Bridge2AI Stage 2 RFA-RM-28-010 (forecast)](https://simpler.grants.gov/opportunity/602cbc1a-d601-44f1-90d7-e6914ba594a6) | Federal | $1M to $7M |
 | 2027-03-02 | NSF CISE | [PESOSE NSF 26-506 with DCL NSF 26-015 AI Agent Ecosystems](https://www.nsf.gov/funding/opportunities/dcl-advancing-artificial-intelligence-ai-agent-ecosystems) | Federal |  |
