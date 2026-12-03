@@ -2230,5 +2230,13 @@
   "link_verified": true,
   "cycle": "Unknown",
   "access": "unknown"
+ },
+ {
+  "funder": "DoD SBIR/STTR (DSIP topics)",
+  "category": "defense_niche",
+  "link": "https://www.dodsbirsttr.mil/topics-app/",
+  "link_verified": true,
+  "cycle": "Monthly topic releases on the first Wednesday, about 3 to 4 weeks pre-release then about 4 weeks open",
+  "access": "partner"
  }
 ]

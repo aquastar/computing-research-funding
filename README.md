@@ -1,8 +1,8 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **138 open now, 89 rolling**, out of
-335 tracked, plus a watchlist of 279 funders checked on every sweep.
+industry, swept twice a week. **134 open now, 89 rolling**, out of
+335 tracked, plus a watchlist of 280 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
 
@@ -10,16 +10,12 @@ industry, swept twice a week. **138 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-02 (brief of 2026-11-27). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-03 (brief of 2026-11-27). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-02 | ARPA-H | [SPECTRA ARPA-H-SOL-26-163](https://arpa-h.gov/explore-funding/programs/spectra) | Federal |  |
-| 2026-12-02 | Blavatnik | [National Awards 2027 (limited, unverified)](https://blavatnikawards.org/) | Foundation | Laureate $250K unrestricted, Finalists $15K, per category |
-| 2026-12-02 | NSF | [Expeditions NSF 26-525](https://www.nsf.gov/funding/opportunities/expeditions-expeditions-computing/nsf26-525/solicitation) | Federal | Up to $15M over 7 years, 2 to 4 awards |
-| 2026-12-02 | NYSERDA | [Commercialization Cohort Round 1 a0rcr00001L5iYZ](https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001L5iYZ) | State | Unverified (NYSERDA portal 403, secondary source: 1 award per topic, est $500K to $2M over 4 years) |
 | 2026-12-03 | IBM and partners | [Steerability Challenge NeurIPS 2026](https://steerability.github.io/competition/) | Industry | Prize $40K+ for 1st to 3rd place per track (pool not stated) |
 | 2026-12-03 | NYS DOL | [GCEW-EV (unverified)](https://assembly.ny.gov/write/upload/postings/2026/pdfs/20260831_0119535.pdf) | State |  |
 | 2026-12-04 | ARIA | [Robot Locomotion concept papers](https://www.aria.org.uk/) | Public (non-US) | TA1 up to GBP 15M over 4 years, TA2 normally GBP 1M to 2M (max GBP 4M) up to 30 months |

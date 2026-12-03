@@ -1,57 +1,5 @@
 [
  {
-  "sponsor": "ARPA-H",
-  "program": "SPECTRA ARPA-H-SOL-26-163",
-  "category": "Federal",
-  "deadline": "TA4 2026-10-18, TA1 TA2 2026-12-02",
-  "next_deadline": "2026-12-02",
-  "status": "open",
-  "award": "",
-  "summary": "An ARPA-H solicitation, judged on a short solution summary first.",
-  "eligibility": "",
-  "link": "https://arpa-h.gov/explore-funding/programs/spectra",
-  "first_seen": "2026-10-09"
- },
- {
-  "sponsor": "Blavatnik",
-  "program": "National Awards 2027 (limited, unverified)",
-  "category": "Foundation",
-  "deadline": "2026-12-02",
-  "next_deadline": "2026-12-02",
-  "status": "open",
-  "award": "Laureate $250K unrestricted, Finalists $15K, per category",
-  "summary": "A private foundation grant.",
-  "eligibility": "",
-  "link": "https://blavatnikawards.org/",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "NSF",
-  "program": "Expeditions NSF 26-525",
-  "category": "Federal",
-  "deadline": "prelim 2026-12-02",
-  "next_deadline": "2026-12-02",
-  "status": "open",
-  "award": "Up to $15M over 7 years, 2 to 4 awards",
-  "summary": "A center-scale award for a large multi-investigator team.",
-  "eligibility": "",
-  "link": "https://www.nsf.gov/funding/opportunities/expeditions-expeditions-computing/nsf26-525/solicitation",
-  "first_seen": "2026-10-09"
- },
- {
-  "sponsor": "NYSERDA",
-  "program": "Commercialization Cohort Round 1 a0rcr00001L5iYZ",
-  "category": "State",
-  "deadline": "2026-12-02",
-  "next_deadline": "2026-12-02",
-  "status": "open",
-  "award": "Unverified (NYSERDA portal 403, secondary source: 1 award per topic, est $500K to $2M over 4 years)",
-  "summary": "A New York State programme.",
-  "eligibility": "",
-  "link": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001L5iYZ",
-  "first_seen": "2026-10-16"
- },
- {
   "sponsor": "IBM and partners",
   "program": "Steerability Challenge NeurIPS 2026",
   "category": "Industry",
@@ -3238,6 +3186,19 @@
  },
  {
   "sponsor": "ARPA-H",
+  "program": "SPECTRA ARPA-H-SOL-26-163",
+  "category": "Federal",
+  "deadline": "TA4 2026-10-18, TA1 TA2 2026-12-02",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "An ARPA-H solicitation, judged on a short solution summary first.",
+  "eligibility": "",
+  "link": "https://arpa-h.gov/explore-funding/programs/spectra",
+  "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "ARPA-H",
   "program": "SURPASS ARPA-H-SOL-26-164",
   "category": "Federal",
   "deadline": "Solution Summary 2026-11-30",
@@ -3312,6 +3273,19 @@
   "summary": "An open call, with the funder setting the topic.",
   "eligibility": "",
   "link": "https://middlepowers.ai/",
+  "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "Blavatnik",
+  "program": "National Awards 2027 (limited, unverified)",
+  "category": "Foundation",
+  "deadline": "2026-12-02",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Laureate $250K unrestricted, Finalists $15K, per category",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://blavatnikawards.org/",
   "first_seen": "2026-10-14"
  },
  {
@@ -3979,6 +3953,19 @@
  },
  {
   "sponsor": "NSF",
+  "program": "Expeditions NSF 26-525",
+  "category": "Federal",
+  "deadline": "prelim 2026-12-02",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $15M over 7 years, 2 to 4 awards",
+  "summary": "A center-scale award for a large multi-investigator team.",
+  "eligibility": "",
+  "link": "https://www.nsf.gov/funding/opportunities/expeditions-expeditions-computing/nsf26-525/solicitation",
+  "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "NSF",
   "program": "RET Sites NSF 24-503",
   "category": "Federal",
   "deadline": "2026-10-14",
@@ -4145,6 +4132,19 @@
   "eligibility": "",
   "link": "https://www.nyserda.ny.gov/All-Programs/Grid-Modernization-Program",
   "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "NYSERDA",
+  "program": "Commercialization Cohort Round 1 a0rcr00001L5iYZ",
+  "category": "State",
+  "deadline": "2026-12-02",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Unverified (NYSERDA portal 403, secondary source: 1 award per topic, est $500K to $2M over 4 years)",
+  "summary": "A New York State programme.",
+  "eligibility": "",
+  "link": "https://portal.nyserda.ny.gov/CORE_Solicitation_Detail_Page?SolicitationId=a0rcr00001L5iYZ",
+  "first_seen": "2026-10-16"
  },
  {
   "sponsor": "ONR",
