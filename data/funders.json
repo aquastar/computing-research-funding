@@ -2238,5 +2238,53 @@
   "link_verified": true,
   "cycle": "Monthly topic releases on the first Wednesday, about 3 to 4 weeks pre-release then about 4 weeks open",
   "access": "partner"
+ },
+ {
+  "funder": "Genesis Mission Consortium funding opportunities",
+  "category": "federal_niche",
+  "link": "https://genesismissionconsortium.org/funding-opportunities/",
+  "link_verified": true,
+  "cycle": "Calls announced through the consortium site, first R&D call 2026-12-02",
+  "access": "limited_submission"
+ },
+ {
+  "funder": "DARPA DSO Pitch Day",
+  "category": "defense_niche",
+  "link": "https://sam.gov/opp/abf3c4b2ab804723a3c40ab2a1ff63c0/view",
+  "link_verified": true,
+  "cycle": "Annual, abstracts in December, pitch in April",
+  "access": "open"
+ },
+ {
+  "funder": "USACE Army Geospatial Center BAA",
+  "category": "defense_niche",
+  "link": "https://sam.gov/opp/c7f31dfc2c2845a7b21fb96a4da930cc/view",
+  "link_verified": true,
+  "cycle": "Annual BAA, white papers accepted through the year",
+  "access": "open"
+ },
+ {
+  "funder": "AHRQ Super Intelligence for Healthcare Improvement",
+  "category": "prize_challenge",
+  "link": "https://www.ahrq.gov/si/sihealthcareimprovement.html",
+  "link_verified": true,
+  "cycle": "Multi phase prizes 2027",
+  "access": "open"
+ },
+ {
+  "funder": "NIA Start-Up Challenge and Accelerator",
+  "category": "prize_challenge",
+  "link": "https://www.nih.gov/challenges/2027-nia-start-challenge-accelerator",
+  "link_verified": false,
+  "cycle": "Annual, Stage 1 in January",
+  "access": "open"
+ },
+ {
+  "funder": "Moonshot AI Kimi for Science",
+  "category": "compute_credits",
+  "link": "https://www.kimi.ai/news/kimi-for-science-program",
+  "link_verified": true,
+  "cycle": "Cohorts, first closed 2026-12-08",
+  "access": "open"
  }
 ]
