@@ -1,7 +1,7 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **158 open now, 89 rolling**, out of
+industry, swept twice a week. **156 open now, 89 rolling**, out of
 360 tracked, plus a watchlist of 286 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
@@ -10,14 +10,12 @@ industry, swept twice a week. **158 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-04 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-05 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-04 | ARIA | [Robot Locomotion concept papers](https://www.aria.org.uk/) | Public (non-US) | TA1 up to GBP 15M over 4 years, TA2 normally GBP 1M to 2M (max GBP 4M) up to 30 months |
-| 2026-12-04 | Dept of the Air Force | [RFI 110926-2 AI/SI cislunar autonomy](https://sam.gov/opp/2be442c5e19a4c3cb2aafe6522843256/view) |  | N/a (RFI) |
 | 2026-12-05 | IBM and partners | [Steerability Challenge NeurIPS 2026](https://steerability.github.io/competition/) | Industry | Prize $40K+ for 1st to 3rd place per track (pool not stated) |
 | 2026-12-05 | UCSD ABKGroup and NVIDIA | [ISPD 2027 Contest MCMM Post CTS Buffering and Sizing](https://github.com/ABKGroup/ISPD27-Contest) | Industry | Prizes USD 1,500, 750, 375 plus NVIDIA GPUs for top 3 |
 | 2026-12-07 | Alzheimer's Drug Discovery Foundation | [Diagnostics Accelerator and digital biomarker RFPs](https://www.alzdiscovery.org/research-and-grants/funding-opportunities) | Foundation | Unverified (invited full proposals only, LOI passed) |

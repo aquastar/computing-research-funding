@@ -1,31 +1,5 @@
 [
  {
-  "sponsor": "ARIA",
-  "program": "Robot Locomotion concept papers",
-  "category": "Public (non-US)",
-  "deadline": "2026-12-04",
-  "next_deadline": "2026-12-04",
-  "status": "open",
-  "award": "TA1 up to GBP 15M over 4 years, TA2 normally GBP 1M to 2M (max GBP 4M) up to 30 months",
-  "summary": "A call from a public funder outside the US.",
-  "eligibility": "",
-  "link": "https://www.aria.org.uk/",
-  "first_seen": "2026-10-23"
- },
- {
-  "sponsor": "Dept of the Air Force",
-  "program": "RFI 110926-2 AI/SI cislunar autonomy",
-  "category": "",
-  "deadline": "2026-12-04",
-  "next_deadline": "2026-12-04",
-  "status": "open",
-  "award": "N/a (RFI)",
-  "summary": "A request for comment, not a funding call.",
-  "eligibility": "",
-  "link": "https://sam.gov/opp/2be442c5e19a4c3cb2aafe6522843256/view",
-  "first_seen": "2026-11-13"
- },
- {
   "sponsor": "IBM and partners",
   "program": "Steerability Challenge NeurIPS 2026",
   "category": "Industry",
@@ -3458,6 +3432,19 @@
   "first_seen": "2026-10-16"
  },
  {
+  "sponsor": "ARIA",
+  "program": "Robot Locomotion concept papers",
+  "category": "Public (non-US)",
+  "deadline": "2026-12-04",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "TA1 up to GBP 15M over 4 years, TA2 normally GBP 1M to 2M (max GBP 4M) up to 30 months",
+  "summary": "A call from a public funder outside the US.",
+  "eligibility": "",
+  "link": "https://www.aria.org.uk/",
+  "first_seen": "2026-10-23"
+ },
+ {
   "sponsor": "Arnold Ventures",
   "program": "K-12 RFP",
   "category": "Foundation",
@@ -3729,6 +3716,19 @@
   "eligibility": "",
   "link": "https://sam.gov/",
   "first_seen": "2026-11-06"
+ },
+ {
+  "sponsor": "Dept of the Air Force",
+  "program": "RFI 110926-2 AI/SI cislunar autonomy",
+  "category": "",
+  "deadline": "2026-12-04",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "N/a (RFI)",
+  "summary": "A request for comment, not a funding call.",
+  "eligibility": "",
+  "link": "https://sam.gov/opp/2be442c5e19a4c3cb2aafe6522843256/view",
+  "first_seen": "2026-11-13"
  },
  {
   "sponsor": "DoD",
