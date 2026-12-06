@@ -1,31 +1,5 @@
 [
  {
-  "sponsor": "IBM and partners",
-  "program": "Steerability Challenge NeurIPS 2026",
-  "category": "Industry",
-  "deadline": "2026-12-05 AoE",
-  "next_deadline": "2026-12-05",
-  "status": "open",
-  "award": "Prize $40K+ for 1st to 3rd place per track (pool not stated)",
-  "summary": "An open competition judged on results, not on a proposal.",
-  "eligibility": "",
-  "link": "https://steerability.github.io/competition/",
-  "first_seen": "2026-10-27"
- },
- {
-  "sponsor": "UCSD ABKGroup and NVIDIA",
-  "program": "ISPD 2027 Contest MCMM Post CTS Buffering and Sizing",
-  "category": "Industry",
-  "deadline": "registration 2026-12-05, final 2027-03-20",
-  "next_deadline": "2026-12-05",
-  "status": "open",
-  "award": "Prizes USD 1,500, 750, 375 plus NVIDIA GPUs for top 3",
-  "summary": "A company programme.",
-  "eligibility": "",
-  "link": "https://github.com/ABKGroup/ISPD27-Contest",
-  "first_seen": "2026-10-27"
- },
- {
   "sponsor": "Alzheimer's Drug Discovery Foundation",
   "program": "Diagnostics Accelerator and digital biomarker RFPs",
   "category": "Foundation",
@@ -1675,6 +1649,19 @@
   "eligibility": "",
   "link": "https://simpler.grants.gov/search?query=26-510",
   "first_seen": "2026-11-13"
+ },
+ {
+  "sponsor": "UCSD ABKGroup and NVIDIA",
+  "program": "ISPD 2027 Contest MCMM Post CTS Buffering and Sizing",
+  "category": "Industry",
+  "deadline": "registration 2026-12-05, final 2027-03-20",
+  "next_deadline": "2027-03-20",
+  "status": "open",
+  "award": "Prizes USD 1,500, 750, 375 plus NVIDIA GPUs for top 3",
+  "summary": "A company programme.",
+  "eligibility": "",
+  "link": "https://github.com/ABKGroup/ISPD27-Contest",
+  "first_seen": "2026-10-27"
  },
  {
   "sponsor": "AFOSR",
@@ -3885,6 +3872,19 @@
   "eligibility": "",
   "link": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
   "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "IBM and partners",
+  "program": "Steerability Challenge NeurIPS 2026",
+  "category": "Industry",
+  "deadline": "2026-12-05 AoE",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Prize $40K+ for 1st to 3rd place per track (pool not stated)",
+  "summary": "An open competition judged on results, not on a proposal.",
+  "eligibility": "",
+  "link": "https://steerability.github.io/competition/",
+  "first_seen": "2026-10-27"
  },
  {
   "sponsor": "ICASSP 2027",

@@ -1,7 +1,7 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **156 open now, 89 rolling**, out of
+industry, swept twice a week. **155 open now, 89 rolling**, out of
 360 tracked, plus a watchlist of 286 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
@@ -10,14 +10,12 @@ industry, swept twice a week. **156 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-05 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-06 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-05 | IBM and partners | [Steerability Challenge NeurIPS 2026](https://steerability.github.io/competition/) | Industry | Prize $40K+ for 1st to 3rd place per track (pool not stated) |
-| 2026-12-05 | UCSD ABKGroup and NVIDIA | [ISPD 2027 Contest MCMM Post CTS Buffering and Sizing](https://github.com/ABKGroup/ISPD27-Contest) | Industry | Prizes USD 1,500, 750, 375 plus NVIDIA GPUs for top 3 |
 | 2026-12-07 | Alzheimer's Drug Discovery Foundation | [Diagnostics Accelerator and digital biomarker RFPs](https://www.alzdiscovery.org/research-and-grants/funding-opportunities) | Foundation | Unverified (invited full proposals only, LOI passed) |
 | 2026-12-07 | DARPA IPTO | [Intrinsic Market Resilience DARPA-PS-26-138](https://www.darpa.mil/research/programs/intrinsic-market-resilience-imr) | Federal |  |
 | 2026-12-07 | Hearing Health Foundation | [ERG 2027 to 2028 cycle now open](https://hearinghealthfoundation.org/how-to-apply) | Foundation | Up to $50K per year (Expanded Discovery up to $100K per year), 2 years |
@@ -145,6 +143,7 @@ Last synced 2026-12-05 (brief of 2026-12-04). Entries marked unverified were not
 | 2027-03-12 | AHRQ | [SI for Healthcare Improvement: Clinical Evidence Synthesis Challenge and SI Tech Sprint (OLD 2026, COMPETES)](https://www.ahrq.gov/si/sihealthcareimprovement.html) | Federal | Pool $5.85M (grand up to $5.35M) and $2.1M (top $400K per track) |
 | 2027-03-15 | AFRL RI | [AI and Next Generation Distributed C2 BAA FA8750-23-S-7006](https://sam.gov/) | Federal | $200K to $20M per award, up to 48 months |
 | 2027-03-15 | NSF TIP | [SBIR/STTR NSF 26-510 (small business only)](https://simpler.grants.gov/search?query=26-510) | Federal | Phase I up to $305K (6 to 18 months), Phase II up to $1.25M (typically 24 months) |
+| 2027-03-20 | UCSD ABKGroup and NVIDIA | [ISPD 2027 Contest MCMM Post CTS Buffering and Sizing](https://github.com/ABKGroup/ISPD27-Contest) | Industry | Prizes USD 1,500, 750, 375 plus NVIDIA GPUs for top 3 |
 | 2027-04-05 | AFOSR | [DEPSCoR RC NOFOAFRLAFOSR20260004](https://simpler.grants.gov/opportunity/b1489614-88c5-4534-a1ef-ffafdd1ba9d0) | Federal |  |
 | 2027-04-05 | NSF | [CyberAI SFS NSF 26-503 (OLD 2026, Fundlark)](https://www.nsf.gov/funding/opportunities/cyberai-sfs-cyberaicorps-scholarship-service/nsf26-503/solicitation) | Federal | $100K to $200K per year, max $500K, 3 years |
 | 2027-04-23 | DARPA MXO | [Office-wide ISO DARPA-PS-26-115 Amd 02 (issued 2026-05)](https://sam.gov/opp/d7fb644349434308a393d2ad9acee762/view) | Federal | Not stated, OT or ETA |
