@@ -1,7 +1,7 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **155 open now, 89 rolling**, out of
+industry, swept twice a week. **149 open now, 89 rolling**, out of
 360 tracked, plus a watchlist of 286 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
@@ -10,18 +10,12 @@ industry, swept twice a week. **155 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-06 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-08 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-07 | Alzheimer's Drug Discovery Foundation | [Diagnostics Accelerator and digital biomarker RFPs](https://www.alzdiscovery.org/research-and-grants/funding-opportunities) | Foundation | Unverified (invited full proposals only, LOI passed) |
-| 2026-12-07 | DARPA IPTO | [Intrinsic Market Resilience DARPA-PS-26-138](https://www.darpa.mil/research/programs/intrinsic-market-resilience-imr) | Federal |  |
-| 2026-12-07 | Hearing Health Foundation | [ERG 2027 to 2028 cycle now open](https://hearinghealthfoundation.org/how-to-apply) | Foundation | Up to $50K per year (Expanded Discovery up to $100K per year), 2 years |
-| 2026-12-07 | Kaggle and Enveda | [CASMI 2026 (unverified)](https://www.kaggle.com/competitions) | Industry | $50K in Kaggle Awards Points and medals per CASMI site (Kaggle page not openable) |
-| 2026-12-07 | NIMHD SCHARE | [Whole Person Data Integration registration extended, Phase 1 2027-01-22](https://www.nimhd.nih.gov/resources/schare/grand-challenges) | Federal | Pool $1M, Phase 1 $10K x 10, Phase 2 $100K x 4, Phase 3 top prize $275K |
-| 2026-12-07 | W. M. Keck Foundation | [Research Program June 2027 cycle (limited)](https://www.wmkeck.org/research-overview/) | Foundation | $1M to $1.3M over 3 years typical |
 | 2026-12-08 | DARPA DSO | [Altered B Proposers Day DARPA-SN-27-20](https://sam.gov/opp/fe1ca1ee1ccb4170b7b8c7b2dfa871d0/view) | Federal | N/a (PA expected Dec 2026) |
 | 2026-12-08 | DARPA via Riverside Research | [AI Forge Cycle 2 Project Ventures](https://www.stonybrook.edu/proposal-development/funding-opportunities/limited-competitions/_current-competitions/darpa-ai-forge-cycle-2.html) | University | Up to $1.5M per Project Venture plus compute estimate up to $1M, 12 months |
 | 2026-12-08 | ICASSP 2027 | [GC-4 Audio Editing Challenge](https://audio-editing-challenge.github.io/) | Industry | Pool $7K, top prize $2K per track |

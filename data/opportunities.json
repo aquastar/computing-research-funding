@@ -1,83 +1,5 @@
 [
  {
-  "sponsor": "Alzheimer's Drug Discovery Foundation",
-  "program": "Diagnostics Accelerator and digital biomarker RFPs",
-  "category": "Foundation",
-  "deadline": "full proposals 2026-12-07",
-  "next_deadline": "2026-12-07",
-  "status": "open",
-  "award": "Unverified (invited full proposals only, LOI passed)",
-  "summary": "Takes existing results toward deployment rather than funding new science.",
-  "eligibility": "",
-  "link": "https://www.alzdiscovery.org/research-and-grants/funding-opportunities",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "DARPA IPTO",
-  "program": "Intrinsic Market Resilience DARPA-PS-26-138",
-  "category": "Federal",
-  "deadline": "2026-12-07 2 PM ET",
-  "next_deadline": "2026-12-07",
-  "status": "open",
-  "award": "",
-  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
-  "eligibility": "",
-  "link": "https://www.darpa.mil/research/programs/intrinsic-market-resilience-imr",
-  "first_seen": "2026-10-09"
- },
- {
-  "sponsor": "Hearing Health Foundation",
-  "program": "ERG 2027 to 2028 cycle now open",
-  "category": "Foundation",
-  "deadline": "LOI 2026-12-07",
-  "next_deadline": "2026-12-07",
-  "status": "open",
-  "award": "Up to $50K per year (Expanded Discovery up to $100K per year), 2 years",
-  "summary": "A private foundation grant.",
-  "eligibility": "",
-  "link": "https://hearinghealthfoundation.org/how-to-apply",
-  "first_seen": "2026-10-23"
- },
- {
-  "sponsor": "Kaggle and Enveda",
-  "program": "CASMI 2026 (unverified)",
-  "category": "Industry",
-  "deadline": "entry 2026-12-07",
-  "next_deadline": "2026-12-07",
-  "status": "open",
-  "award": "$50K in Kaggle Awards Points and medals per CASMI site (Kaggle page not openable)",
-  "summary": "A company programme.",
-  "eligibility": "",
-  "link": "https://www.kaggle.com/competitions",
-  "first_seen": "2026-11-02"
- },
- {
-  "sponsor": "NIMHD SCHARE",
-  "program": "Whole Person Data Integration registration extended, Phase 1 2027-01-22",
-  "category": "Federal",
-  "deadline": "2026-12-07",
-  "next_deadline": "2026-12-07",
-  "status": "open",
-  "award": "Pool $1M, Phase 1 $10K x 10, Phase 2 $100K x 4, Phase 3 top prize $275K",
-  "summary": "A federal research call.",
-  "eligibility": "",
-  "link": "https://www.nimhd.nih.gov/resources/schare/grand-challenges",
-  "first_seen": "2026-11-13"
- },
- {
-  "sponsor": "W. M. Keck Foundation",
-  "program": "Research Program June 2027 cycle (limited)",
-  "category": "Foundation",
-  "deadline": "2026-12-07",
-  "next_deadline": "2026-12-07",
-  "status": "open",
-  "award": "$1M to $1.3M over 3 years typical",
-  "summary": "A private foundation grant.",
-  "eligibility": "",
-  "link": "https://www.wmkeck.org/research-overview/",
-  "first_seen": "2026-10-14"
- },
- {
   "sponsor": "DARPA DSO",
   "program": "Altered B Proposers Day DARPA-SN-27-20",
   "category": "Federal",
@@ -3289,6 +3211,19 @@
   "first_seen": "2026-10-16"
  },
  {
+  "sponsor": "Alzheimer's Drug Discovery Foundation",
+  "program": "Diagnostics Accelerator and digital biomarker RFPs",
+  "category": "Foundation",
+  "deadline": "full proposals 2026-12-07",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Unverified (invited full proposals only, LOI passed)",
+  "summary": "Takes existing results toward deployment rather than funding new science.",
+  "eligibility": "",
+  "link": "https://www.alzdiscovery.org/research-and-grants/funding-opportunities",
+  "first_seen": "2026-10-14"
+ },
+ {
   "sponsor": "Amazon",
   "program": "Amazon Research Awards Fall 2026 (9 calls)",
   "category": "Industry",
@@ -3667,6 +3602,19 @@
  },
  {
   "sponsor": "DARPA IPTO",
+  "program": "Intrinsic Market Resilience DARPA-PS-26-138",
+  "category": "Federal",
+  "deadline": "2026-12-07 2 PM ET",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
+  "eligibility": "",
+  "link": "https://www.darpa.mil/research/programs/intrinsic-market-resilience-imr",
+  "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "DARPA IPTO",
   "program": "FastVacc RFI DARPA-SN-27-13 (unverified)",
   "category": "Federal",
   "deadline": "2026-11-13",
@@ -3848,6 +3796,19 @@
   "first_seen": "2026-10-14"
  },
  {
+  "sponsor": "Hearing Health Foundation",
+  "program": "ERG 2027 to 2028 cycle now open",
+  "category": "Foundation",
+  "deadline": "LOI 2026-12-07",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $50K per year (Expanded Discovery up to $100K per year), 2 years",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://hearinghealthfoundation.org/how-to-apply",
+  "first_seen": "2026-10-23"
+ },
+ {
   "sponsor": "Humanity AI",
   "program": "Communities Leading on AI open call",
   "category": "Industry",
@@ -3924,6 +3885,19 @@
   "eligibility": "",
   "link": "https://www.johnahartford.org/grants-strategy/2026-call-for-proposals",
   "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "Kaggle and Enveda",
+  "program": "CASMI 2026 (unverified)",
+  "category": "Industry",
+  "deadline": "entry 2026-12-07",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$50K in Kaggle Awards Points and medals per CASMI site (Kaggle page not openable)",
+  "summary": "A company programme.",
+  "eligibility": "",
+  "link": "https://www.kaggle.com/competitions",
+  "first_seen": "2026-11-02"
  },
  {
   "sponsor": "Klingenstein",
@@ -4210,6 +4184,19 @@
   "eligibility": "",
   "link": "https://nij.ojp.gov/funding/current",
   "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "NIMHD SCHARE",
+  "program": "Whole Person Data Integration registration extended, Phase 1 2027-01-22",
+  "category": "Federal",
+  "deadline": "2026-12-07",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Pool $1M, Phase 1 $10K x 10, Phase 2 $100K x 4, Phase 3 top prize $275K",
+  "summary": "A federal research call.",
+  "eligibility": "",
+  "link": "https://www.nimhd.nih.gov/resources/schare/grand-challenges",
+  "first_seen": "2026-11-13"
  },
  {
   "sponsor": "NOAA OAR CPO",
@@ -4652,6 +4639,19 @@
   "eligibility": "",
   "link": "https://simpler.grants.gov/opportunity/2c5fcf26-2264-42ae-9bc9-60f591fd770c",
   "first_seen": "2026-10-16"
+ },
+ {
+  "sponsor": "W. M. Keck Foundation",
+  "program": "Research Program June 2027 cycle (limited)",
+  "category": "Foundation",
+  "deadline": "2026-12-07",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$1M to $1.3M over 3 years typical",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://www.wmkeck.org/research-overview/",
+  "first_seen": "2026-10-14"
  },
  {
   "sponsor": "Water Research Foundation",
