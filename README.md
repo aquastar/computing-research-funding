@@ -1,7 +1,7 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **149 open now, 89 rolling**, out of
+industry, swept twice a week. **146 open now, 89 rolling**, out of
 360 tracked, plus a watchlist of 286 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
@@ -10,20 +10,16 @@ industry, swept twice a week. **149 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-08 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-09 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-08 | DARPA DSO | [Altered B Proposers Day DARPA-SN-27-20](https://sam.gov/opp/fe1ca1ee1ccb4170b7b8c7b2dfa871d0/view) | Federal | N/a (PA expected Dec 2026) |
-| 2026-12-08 | DARPA via Riverside Research | [AI Forge Cycle 2 Project Ventures](https://www.stonybrook.edu/proposal-development/funding-opportunities/limited-competitions/_current-competitions/darpa-ai-forge-cycle-2.html) | University | Up to $1.5M per Project Venture plus compute estimate up to $1M, 12 months |
-| 2026-12-08 | ICASSP 2027 | [GC-4 Audio Editing Challenge](https://audio-editing-challenge.github.io/) | Industry | Pool $7K, top prize $2K per track |
-| 2026-12-08 | Moonshot AI | [Kimi for Science first cohort](https://www.kimi.ai/news/kimi-for-science-program) | Industry | Up to $20K API credits, no cash |
-| 2026-12-08 | NIOSH | [WTC Health Program U01 RFA-OH-26-001](https://simpler.grants.gov/search?query=RFA-OH-26-001) |  | Up to $550K per budget period, up to 3 years, about 30 awards |
 | 2026-12-09 | NASA STMD | [NSTGRO27 NNH26ZTR001N-26NSTGRO-B4](https://solicitation.nasaprs.com/NNH26ZTR001N-26NSTGRO_B4) | Federal | Up to $84K per year, up to 4 years |
 | 2026-12-10 | DARPA IPTO | [Nassau Proposers Day DARPA-SN-27-08](https://www.darpa.mil/events/2026/proposers-day-nassau) | Federal |  |
 | 2026-12-11 | AFOSR | [FY2027 YIP FA955026S0003](https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0) | Federal | $150K to $450K |
+| 2026-12-11 | DARPA via Riverside Research | [AI Forge Cycle 2 Project Ventures](https://www.stonybrook.edu/proposal-development/funding-opportunities/limited-competitions/_current-competitions/darpa-ai-forge-cycle-2.html) | University | Up to $1.5M per Project Venture plus compute estimate up to $1M, 12 months |
 | 2026-12-11 | ED IES | [S2S 84.305J ED-GRANTS-101526-001 and NCSER 84.324T ED-GRANTS-101526-002](https://simpler.grants.gov/opportunity/ee52200b-bc1d-4e98-be9c-60992d1d8836) |  | S2S Phase One up to $500K, 1 year, NCSER 324T Phase 1 up to $3.75M over 3 years |
 | 2026-12-11 | NIH NIDCD | [RFI NOT-DC-26-008 Strategic Plan 2028 to 2032 (reissue, new date)](https://grants.nih.gov/grants/guide/notice-files/NOT-DC-26-008.html) | Federal | N/a (RFI) |
 | 2026-12-11 | ONR | [DoN HBCU/MI N0001426SF001](https://www.onr.navy.mil/work-with-us/funding-opportunities/announcements) | Federal | $450K to $525K per award, 3 years, 3 awards |
@@ -72,6 +68,7 @@ Last synced 2026-12-08 (brief of 2026-12-04). Entries marked unverified were not
 | 2027-01-06 | PCORI | [Improving Methods for Conducting Patient-Centered CER Cycle 1 2027](https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027) | Nonprofit |  |
 | 2027-01-06 | PCORI | [Cycle 1 2027 Broad Pragmatic, Phased Large, Science of Engagement, Implementation](https://www.pcori.org/funding-opportunities) | Nonprofit | Broad Pragmatic up to $5M direct (Cat 1) or up to $12M (Cat 2 and 3), 5 years. PLACER up to $2M feasibility (18 months) plus up to $20M full scale (5 years). Science of Engagement up to $1M (2 years) or $1.5M (3 years). Implementation unverified (page 403) |
 | 2027-01-07 | DoD SERDP | [FY28 Core BAA W912HQ27S0001](https://simpler.grants.gov/search?query=W912HQ27S0001) | Federal | Unverified (proposal instructions give no figure, SON funding pages not opened) |
+| 2027-01-07 | ICASSP 2027 | [GC-4 Audio Editing Challenge](https://audio-editing-challenge.github.io/) | Industry | Pool $7K, top prize $2K per track |
 | 2027-01-07 | NSF | [X-Labs AI for Physical Systems](https://www.nsf.gov/funding/initiatives/nsf-x-labs) | Federal | Phase 0 up to $1.5M (9 months), Phase 1 up to $50M per year (24 to 36 months), OT awards |
 | 2027-01-08 | Dana Foundation | [Professional Development Awards and MA3 Challenge](https://dana.org/grants/) | Foundation | MA3 $250K per award, duration not stated |
 | 2027-01-08 | DARPA MTO | [BEAMERS DARPA-PS-27-05 (classified, low)](https://sam.gov/opp/505bd830ede8416fa34fbb02dc3278da/view) | Federal | Not stated in unclassified PS (multiple OT awards, two phases) |

@@ -1,70 +1,5 @@
 [
  {
-  "sponsor": "DARPA DSO",
-  "program": "Altered B Proposers Day DARPA-SN-27-20",
-  "category": "Federal",
-  "deadline": "registration 2026-12-08 5 PM ET",
-  "next_deadline": "2026-12-08",
-  "status": "open",
-  "award": "N/a (PA expected Dec 2026)",
-  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
-  "eligibility": "",
-  "link": "https://sam.gov/opp/fe1ca1ee1ccb4170b7b8c7b2dfa871d0/view",
-  "first_seen": "2026-11-20"
- },
- {
-  "sponsor": "DARPA via Riverside Research",
-  "program": "AI Forge Cycle 2 Project Ventures",
-  "category": "University",
-  "deadline": "abstract 2026-11-06 (passed), full by invitation 2026-12-08, Pitch Day 2026-12-11 (program renamed SI Forge)",
-  "next_deadline": "2026-12-08",
-  "status": "open",
-  "award": "Up to $1.5M per Project Venture plus compute estimate up to $1M, 12 months",
-  "summary": "An internal university programme.",
-  "eligibility": "",
-  "link": "https://www.stonybrook.edu/proposal-development/funding-opportunities/limited-competitions/_current-competitions/darpa-ai-forge-cycle-2.html",
-  "first_seen": "2026-11-02"
- },
- {
-  "sponsor": "ICASSP 2027",
-  "program": "GC-4 Audio Editing Challenge",
-  "category": "Industry",
-  "deadline": "ranking 2026-12-08, papers 2027-01-07",
-  "next_deadline": "2026-12-08",
-  "status": "open",
-  "award": "Pool $7K, top prize $2K per track",
-  "summary": "An open competition judged on results, not on a proposal.",
-  "eligibility": "",
-  "link": "https://audio-editing-challenge.github.io/",
-  "first_seen": "2026-11-02"
- },
- {
-  "sponsor": "Moonshot AI",
-  "program": "Kimi for Science first cohort",
-  "category": "Industry",
-  "deadline": "2026-12-08",
-  "next_deadline": "2026-12-08",
-  "status": "open",
-  "award": "Up to $20K API credits, no cash",
-  "summary": "A company programme.",
-  "eligibility": "",
-  "link": "https://www.kimi.ai/news/kimi-for-science-program",
-  "first_seen": "2026-12-04"
- },
- {
-  "sponsor": "NIOSH",
-  "program": "WTC Health Program U01 RFA-OH-26-001",
-  "category": "",
-  "deadline": "2026-12-08",
-  "next_deadline": "2026-12-08",
-  "status": "open",
-  "award": "Up to $550K per budget period, up to 3 years, about 30 awards",
-  "summary": "A cooperative agreement, with programme staff involved in the work.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/search?query=RFA-OH-26-001",
-  "first_seen": "2026-10-16"
- },
- {
   "sponsor": "NASA STMD",
   "program": "NSTGRO27 NNH26ZTR001N-26NSTGRO-B4",
   "category": "Federal",
@@ -102,6 +37,19 @@
   "eligibility": "",
   "link": "https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0",
   "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "DARPA via Riverside Research",
+  "program": "AI Forge Cycle 2 Project Ventures",
+  "category": "University",
+  "deadline": "abstract 2026-11-06 (passed), full by invitation 2026-12-08, Pitch Day 2026-12-11 (program renamed SI Forge)",
+  "next_deadline": "2026-12-11",
+  "status": "open",
+  "award": "Up to $1.5M per Project Venture plus compute estimate up to $1M, 12 months",
+  "summary": "An internal university programme.",
+  "eligibility": "",
+  "link": "https://www.stonybrook.edu/proposal-development/funding-opportunities/limited-competitions/_current-competitions/darpa-ai-forge-cycle-2.html",
+  "first_seen": "2026-11-02"
  },
  {
   "sponsor": "ED IES",
@@ -726,6 +674,19 @@
   "eligibility": "",
   "link": "https://simpler.grants.gov/search?query=W912HQ27S0001",
   "first_seen": "2026-11-06"
+ },
+ {
+  "sponsor": "ICASSP 2027",
+  "program": "GC-4 Audio Editing Challenge",
+  "category": "Industry",
+  "deadline": "ranking 2026-12-08, papers 2027-01-07",
+  "next_deadline": "2027-01-07",
+  "status": "open",
+  "award": "Pool $7K, top prize $2K per track",
+  "summary": "An open competition judged on results, not on a proposal.",
+  "eligibility": "",
+  "link": "https://audio-editing-challenge.github.io/",
+  "first_seen": "2026-11-02"
  },
  {
   "sponsor": "NSF",
@@ -3601,6 +3562,19 @@
   "first_seen": "2026-10-14"
  },
  {
+  "sponsor": "DARPA DSO",
+  "program": "Altered B Proposers Day DARPA-SN-27-20",
+  "category": "Federal",
+  "deadline": "registration 2026-12-08 5 PM ET",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "N/a (PA expected Dec 2026)",
+  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
+  "eligibility": "",
+  "link": "https://sam.gov/opp/fe1ca1ee1ccb4170b7b8c7b2dfa871d0/view",
+  "first_seen": "2026-11-20"
+ },
+ {
   "sponsor": "DARPA IPTO",
   "program": "Intrinsic Market Resilience DARPA-PS-26-138",
   "category": "Federal",
@@ -3965,6 +3939,19 @@
   "first_seen": "2026-11-20"
  },
  {
+  "sponsor": "Moonshot AI",
+  "program": "Kimi for Science first cohort",
+  "category": "Industry",
+  "deadline": "2026-12-08",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $20K API credits, no cash",
+  "summary": "A company programme.",
+  "eligibility": "",
+  "link": "https://www.kimi.ai/news/kimi-for-science-program",
+  "first_seen": "2026-12-04"
+ },
+ {
   "sponsor": "Mozilla Foundation",
   "program": "Human-Scale AI Incubator (unverified, issued 2026-10-22)",
   "category": "Foundation",
@@ -4197,6 +4184,19 @@
   "eligibility": "",
   "link": "https://www.nimhd.nih.gov/resources/schare/grand-challenges",
   "first_seen": "2026-11-13"
+ },
+ {
+  "sponsor": "NIOSH",
+  "program": "WTC Health Program U01 RFA-OH-26-001",
+  "category": "",
+  "deadline": "2026-12-08",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $550K per budget period, up to 3 years, about 30 awards",
+  "summary": "A cooperative agreement, with programme staff involved in the work.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/search?query=RFA-OH-26-001",
+  "first_seen": "2026-10-16"
  },
  {
   "sponsor": "NOAA OAR CPO",
