@@ -10,13 +10,12 @@ industry, swept twice a week. **146 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-09 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-10 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-09 | NASA STMD | [NSTGRO27 NNH26ZTR001N-26NSTGRO-B4](https://solicitation.nasaprs.com/NNH26ZTR001N-26NSTGRO_B4) | Federal | Up to $84K per year, up to 4 years |
 | 2026-12-10 | DARPA IPTO | [Nassau Proposers Day DARPA-SN-27-08](https://www.darpa.mil/events/2026/proposers-day-nassau) | Federal |  |
 | 2026-12-11 | AFOSR | [FY2027 YIP FA955026S0003](https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0) | Federal | $150K to $450K |
 | 2026-12-11 | DARPA via Riverside Research | [AI Forge Cycle 2 Project Ventures](https://www.stonybrook.edu/proposal-development/funding-opportunities/limited-competitions/_current-competitions/darpa-ai-forge-cycle-2.html) | University | Up to $1.5M per Project Venture plus compute estimate up to $1M, 12 months |
@@ -134,6 +133,7 @@ Last synced 2026-12-09 (brief of 2026-12-04). Entries marked unverified were not
 | 2027-03-12 | AHRQ | [SI for Healthcare Improvement: Clinical Evidence Synthesis Challenge and SI Tech Sprint (OLD 2026, COMPETES)](https://www.ahrq.gov/si/sihealthcareimprovement.html) | Federal | Pool $5.85M (grand up to $5.35M) and $2.1M (top $400K per track) |
 | 2027-03-15 | AFRL RI | [AI and Next Generation Distributed C2 BAA FA8750-23-S-7006](https://sam.gov/) | Federal | $200K to $20M per award, up to 48 months |
 | 2027-03-15 | NSF TIP | [SBIR/STTR NSF 26-510 (small business only)](https://simpler.grants.gov/search?query=26-510) | Federal | Phase I up to $305K (6 to 18 months), Phase II up to $1.25M (typically 24 months) |
+| 2027-03-18 | NASA STMD | [NSTGRO27 NNH26ZTR001N-26NSTGRO-B4](https://solicitation.nasaprs.com/NNH26ZTR001N-26NSTGRO_B4) | Federal | Up to $84K per year, up to 4 years |
 | 2027-03-20 | UCSD ABKGroup and NVIDIA | [ISPD 2027 Contest MCMM Post CTS Buffering and Sizing](https://github.com/ABKGroup/ISPD27-Contest) | Industry | Prizes USD 1,500, 750, 375 plus NVIDIA GPUs for top 3 |
 | 2027-04-05 | AFOSR | [DEPSCoR RC NOFOAFRLAFOSR20260004](https://simpler.grants.gov/opportunity/b1489614-88c5-4534-a1ef-ffafdd1ba9d0) | Federal |  |
 | 2027-04-05 | NSF | [CyberAI SFS NSF 26-503 (OLD 2026, Fundlark)](https://www.nsf.gov/funding/opportunities/cyberai-sfs-cyberaicorps-scholarship-service/nsf26-503/solicitation) | Federal | $100K to $200K per year, max $500K, 3 years |

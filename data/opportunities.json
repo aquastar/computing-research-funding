@@ -1,18 +1,5 @@
 [
  {
-  "sponsor": "NASA STMD",
-  "program": "NSTGRO27 NNH26ZTR001N-26NSTGRO-B4",
-  "category": "Federal",
-  "deadline": "prelim 2026-12-09, final 2027-03-18",
-  "next_deadline": "2026-12-09",
-  "status": "open",
-  "award": "Up to $84K per year, up to 4 years",
-  "summary": "A federal research call.",
-  "eligibility": "",
-  "link": "https://solicitation.nasaprs.com/NNH26ZTR001N-26NSTGRO_B4",
-  "first_seen": "2026-11-13"
- },
- {
   "sponsor": "DARPA IPTO",
   "program": "Nassau Proposers Day DARPA-SN-27-08",
   "category": "Federal",
@@ -1531,6 +1518,19 @@
   "summary": "An NSF solicitation with its own topic and deadline.",
   "eligibility": "",
   "link": "https://simpler.grants.gov/search?query=26-510",
+  "first_seen": "2026-11-13"
+ },
+ {
+  "sponsor": "NASA STMD",
+  "program": "NSTGRO27 NNH26ZTR001N-26NSTGRO-B4",
+  "category": "Federal",
+  "deadline": "prelim 2026-12-09, final 2027-03-18",
+  "next_deadline": "2027-03-18",
+  "status": "open",
+  "award": "Up to $84K per year, up to 4 years",
+  "summary": "A federal research call.",
+  "eligibility": "",
+  "link": "https://solicitation.nasaprs.com/NNH26ZTR001N-26NSTGRO_B4",
   "first_seen": "2026-11-13"
  },
  {
