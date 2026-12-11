@@ -1,18 +1,5 @@
 [
  {
-  "sponsor": "DARPA IPTO",
-  "program": "Nassau Proposers Day DARPA-SN-27-08",
-  "category": "Federal",
-  "deadline": "registration 2026-11-07, event 2026-12-10",
-  "next_deadline": "2026-12-10",
-  "status": "open",
-  "award": "",
-  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
-  "eligibility": "",
-  "link": "https://www.darpa.mil/events/2026/proposers-day-nassau",
-  "first_seen": "2026-11-02"
- },
- {
   "sponsor": "AFOSR",
   "program": "FY2027 YIP FA955026S0003",
   "category": "Federal",
@@ -3586,6 +3573,19 @@
   "eligibility": "",
   "link": "https://www.darpa.mil/research/programs/intrinsic-market-resilience-imr",
   "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "DARPA IPTO",
+  "program": "Nassau Proposers Day DARPA-SN-27-08",
+  "category": "Federal",
+  "deadline": "registration 2026-11-07, event 2026-12-10",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
+  "eligibility": "",
+  "link": "https://www.darpa.mil/events/2026/proposers-day-nassau",
+  "first_seen": "2026-11-02"
  },
  {
   "sponsor": "DARPA IPTO",
