@@ -1,70 +1,5 @@
 [
  {
-  "sponsor": "AFOSR",
-  "program": "FY2027 YIP FA955026S0003",
-  "category": "Federal",
-  "deadline": "2026-12-11",
-  "next_deadline": "2026-12-11",
-  "status": "open",
-  "award": "$150K to $450K",
-  "summary": "A single-PI award for someone within a few years of the PhD.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0",
-  "first_seen": "2026-10-09"
- },
- {
-  "sponsor": "DARPA via Riverside Research",
-  "program": "AI Forge Cycle 2 Project Ventures",
-  "category": "University",
-  "deadline": "abstract 2026-11-06 (passed), full by invitation 2026-12-08, Pitch Day 2026-12-11 (program renamed SI Forge)",
-  "next_deadline": "2026-12-11",
-  "status": "open",
-  "award": "Up to $1.5M per Project Venture plus compute estimate up to $1M, 12 months",
-  "summary": "An internal university programme.",
-  "eligibility": "",
-  "link": "https://www.stonybrook.edu/proposal-development/funding-opportunities/limited-competitions/_current-competitions/darpa-ai-forge-cycle-2.html",
-  "first_seen": "2026-11-02"
- },
- {
-  "sponsor": "ED IES",
-  "program": "S2S 84.305J ED-GRANTS-101526-001 and NCSER 84.324T ED-GRANTS-101526-002",
-  "category": "",
-  "deadline": "2026-12-11",
-  "next_deadline": "2026-12-11",
-  "status": "open",
-  "award": "S2S Phase One up to $500K, 1 year, NCSER 324T Phase 1 up to $3.75M over 3 years",
-  "summary": "",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/ee52200b-bc1d-4e98-be9c-60992d1d8836",
-  "first_seen": "2026-10-23"
- },
- {
-  "sponsor": "NIH NIDCD",
-  "program": "RFI NOT-DC-26-008 Strategic Plan 2028 to 2032 (reissue, new date)",
-  "category": "Federal",
-  "deadline": "2026-12-11",
-  "next_deadline": "2026-12-11",
-  "status": "open",
-  "award": "N/a (RFI)",
-  "summary": "A request for comment, not a funding call.",
-  "eligibility": "",
-  "link": "https://grants.nih.gov/grants/guide/notice-files/NOT-DC-26-008.html",
-  "first_seen": "2026-11-13"
- },
- {
-  "sponsor": "ONR",
-  "program": "DoN HBCU/MI N0001426SF001",
-  "category": "Federal",
-  "deadline": "2026-12-11",
-  "next_deadline": "2026-12-11",
-  "status": "open",
-  "award": "$450K to $525K per award, 3 years, 3 awards",
-  "summary": "A federal research call.",
-  "eligibility": "",
-  "link": "https://www.onr.navy.mil/work-with-us/funding-opportunities/announcements",
-  "first_seen": "2026-10-16"
- },
- {
   "sponsor": "NIH ODSS",
   "program": "NOT-OD-27-012 ODSS joins Parent R13 conferences PA-25-080 (released 2026-11-23)",
   "category": "Federal",
@@ -3068,6 +3003,19 @@
   "first_seen": "2026-10-16"
  },
  {
+  "sponsor": "AFOSR",
+  "program": "FY2027 YIP FA955026S0003",
+  "category": "Federal",
+  "deadline": "2026-12-11",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$150K to $450K",
+  "summary": "A single-PI award for someone within a few years of the PhD.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0",
+  "first_seen": "2026-10-09"
+ },
+ {
   "sponsor": "AFRL RI",
   "program": "Knowledge Discovery BAA FA8750-24-S-7006",
   "category": "Federal",
@@ -3627,6 +3575,19 @@
   "first_seen": "2026-11-06"
  },
  {
+  "sponsor": "DARPA via Riverside Research",
+  "program": "AI Forge Cycle 2 Project Ventures",
+  "category": "University",
+  "deadline": "abstract 2026-11-06 (passed), full by invitation 2026-12-08, Pitch Day 2026-12-11 (program renamed SI Forge)",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $1.5M per Project Venture plus compute estimate up to $1M, 12 months",
+  "summary": "An internal university programme.",
+  "eligibility": "",
+  "link": "https://www.stonybrook.edu/proposal-development/funding-opportunities/limited-competitions/_current-competitions/darpa-ai-forge-cycle-2.html",
+  "first_seen": "2026-11-02"
+ },
+ {
   "sponsor": "Dept of the Air Force",
   "program": "RFI 110926-2 AI/SI cislunar autonomy",
   "category": "",
@@ -3729,6 +3690,19 @@
   "eligibility": "",
   "link": "https://www.urmc.rochester.edu/eastman-performance-medicine/research/2026%E2%80%932027-pilot-award-program",
   "first_seen": "2026-11-20"
+ },
+ {
+  "sponsor": "ED IES",
+  "program": "S2S 84.305J ED-GRANTS-101526-001 and NCSER 84.324T ED-GRANTS-101526-002",
+  "category": "",
+  "deadline": "2026-12-11",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "S2S Phase One up to $500K, 1 year, NCSER 324T Phase 1 up to $3.75M over 3 years",
+  "summary": "",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/ee52200b-bc1d-4e98-be9c-60992d1d8836",
+  "first_seen": "2026-10-23"
  },
  {
   "sponsor": "Foresight Institute",
@@ -4134,6 +4108,19 @@
   "first_seen": "2026-10-14"
  },
  {
+  "sponsor": "NIH NIDCD",
+  "program": "RFI NOT-DC-26-008 Strategic Plan 2028 to 2032 (reissue, new date)",
+  "category": "Federal",
+  "deadline": "2026-12-11",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "N/a (RFI)",
+  "summary": "A request for comment, not a funding call.",
+  "eligibility": "",
+  "link": "https://grants.nih.gov/grants/guide/notice-files/NOT-DC-26-008.html",
+  "first_seen": "2026-11-13"
+ },
+ {
   "sponsor": "NIH U24 Music Networks (Music4Pain, AudioAnalgesiA, ENSEMBLE)",
   "program": "Pain pilot RFA (closed 2026-09-01)",
   "category": "University",
@@ -4483,6 +4470,19 @@
   "eligibility": "",
   "link": "https://www.onr.navy.mil/work-with-us/funding-opportunities/special-program-announcement-onr-research-opportunity-fy27",
   "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "ONR",
+  "program": "DoN HBCU/MI N0001426SF001",
+  "category": "Federal",
+  "deadline": "2026-12-11",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$450K to $525K per award, 3 years, 3 awards",
+  "summary": "A federal research call.",
+  "eligibility": "",
+  "link": "https://www.onr.navy.mil/work-with-us/funding-opportunities/announcements",
+  "first_seen": "2026-10-16"
  },
  {
   "sponsor": "RCSA",
