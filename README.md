@@ -10,13 +10,12 @@ industry, swept twice a week. **140 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-12 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-13 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-12 | NIH ODSS | [NOT-OD-27-012 ODSS joins Parent R13 conferences PA-25-080 (released 2026-11-23)](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-012.html) | Federal | Budgets not limited, up to 5 years for recurring series |
 | 2026-12-14 | ACL NIDILRR | [FIP Development HHS-2027-ACL-NIDILRR-IFDV-0304 (forecast)](https://simpler.grants.gov/opportunity/9179a04a-da76-447f-8d23-3a5e899ddd47) | Federal | $245K to $250K per award, about 8 awards (forecast) |
 | 2026-12-14 | ACL NIDILRR | [FIP Research HHS-2027-ACL-NIDILRR-IFRE-0303 (forecast)](https://simpler.grants.gov/opportunity/23540a91-8dc4-454a-89d1-9ecc031b819c) | Federal | $245K to $250K per award, 36 months, about 8 awards (forecast) |
 | 2026-12-14 | DARPA DSO | [Liquid Surge DARPA-PA-25-07-05](https://www.darpa.mil/research/programs/liquid-surge) | Federal | Up to $995K per award (Phase 1 $550K, Phase 2 option $445K), 18 months (9 plus 9), OT |
@@ -131,6 +130,7 @@ Last synced 2026-12-12 (brief of 2026-12-04). Entries marked unverified were not
 | 2027-03-20 | UCSD ABKGroup and NVIDIA | [ISPD 2027 Contest MCMM Post CTS Buffering and Sizing](https://github.com/ABKGroup/ISPD27-Contest) | Industry | Prizes USD 1,500, 750, 375 plus NVIDIA GPUs for top 3 |
 | 2027-04-05 | AFOSR | [DEPSCoR RC NOFOAFRLAFOSR20260004](https://simpler.grants.gov/opportunity/b1489614-88c5-4534-a1ef-ffafdd1ba9d0) | Federal |  |
 | 2027-04-05 | NSF | [CyberAI SFS NSF 26-503 (OLD 2026, Fundlark)](https://www.nsf.gov/funding/opportunities/cyberai-sfs-cyberaicorps-scholarship-service/nsf26-503/solicitation) | Federal | $100K to $200K per year, max $500K, 3 years |
+| 2027-04-12 | NIH ODSS | [NOT-OD-27-012 ODSS joins Parent R13 conferences PA-25-080 (released 2026-11-23)](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-012.html) | Federal | Budgets not limited, up to 5 years for recurring series |
 | 2027-04-23 | DARPA MXO | [Office-wide ISO DARPA-PS-26-115 Amd 02 (issued 2026-05)](https://sam.gov/opp/d7fb644349434308a393d2ad9acee762/view) | Federal | Not stated, OT or ETA |
 | 2027-04-29 | NIH NIDDK | [Kidney AI Discovery: From Nebulae to Nephrons](https://www.nih.gov/challenges/kidney-artificial-intelligence-discovery-challenge-nebulae-nephrons) | Federal |  |
 | 2027-06-01 | DARPA | [Research Solutions Opening DARPA-PA-26-08 (OLD, issued 2026-06-02, Amd 01 2026-11-24 US citizens only, IPA PM rotation)](https://sam.gov/opp/138bc7e3ca8943819357a27b61d15afc/view) | Federal |  |

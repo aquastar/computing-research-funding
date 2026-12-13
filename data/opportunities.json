@@ -1,18 +1,5 @@
 [
  {
-  "sponsor": "NIH ODSS",
-  "program": "NOT-OD-27-012 ODSS joins Parent R13 conferences PA-25-080 (released 2026-11-23)",
-  "category": "Federal",
-  "deadline": "R13 dates 2026-12-12, 2027-04-12, 2027-08-12 5 PM local",
-  "next_deadline": "2026-12-12",
-  "status": "open",
-  "award": "Budgets not limited, up to 5 years for recurring series",
-  "summary": "Supports a meeting rather than research.",
-  "eligibility": "",
-  "link": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-012.html",
-  "first_seen": "2026-11-27"
- },
- {
   "sponsor": "ACL NIDILRR",
   "program": "FIP Development HHS-2027-ACL-NIDILRR-IFDV-0304 (forecast)",
   "category": "Federal",
@@ -1493,6 +1480,19 @@
   "eligibility": "",
   "link": "https://www.nsf.gov/funding/opportunities/cyberai-sfs-cyberaicorps-scholarship-service/nsf26-503/solicitation",
   "first_seen": "2026-12-04"
+ },
+ {
+  "sponsor": "NIH ODSS",
+  "program": "NOT-OD-27-012 ODSS joins Parent R13 conferences PA-25-080 (released 2026-11-23)",
+  "category": "Federal",
+  "deadline": "R13 dates 2026-12-12, 2027-04-12, 2027-08-12 5 PM local",
+  "next_deadline": "2027-04-12",
+  "status": "open",
+  "award": "Budgets not limited, up to 5 years for recurring series",
+  "summary": "Supports a meeting rather than research.",
+  "eligibility": "",
+  "link": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-012.html",
+  "first_seen": "2026-11-27"
  },
  {
   "sponsor": "DARPA MXO",
