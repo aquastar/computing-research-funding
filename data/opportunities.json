@@ -1,70 +1,5 @@
 [
  {
-  "sponsor": "ACL NIDILRR",
-  "program": "FIP Development HHS-2027-ACL-NIDILRR-IFDV-0304 (forecast)",
-  "category": "Federal",
-  "deadline": "est 2026-12-14",
-  "next_deadline": "2026-12-14",
-  "status": "open",
-  "award": "$245K to $250K per award, about 8 awards (forecast)",
-  "summary": "A disability and rehabilitation research project, three years.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/9179a04a-da76-447f-8d23-3a5e899ddd47",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "ACL NIDILRR",
-  "program": "FIP Research HHS-2027-ACL-NIDILRR-IFRE-0303 (forecast)",
-  "category": "Federal",
-  "deadline": "est 2026-12-14",
-  "next_deadline": "2026-12-14",
-  "status": "open",
-  "award": "$245K to $250K per award, 36 months, about 8 awards (forecast)",
-  "summary": "A disability and rehabilitation research project, three years.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/23540a91-8dc4-454a-89d1-9ecc031b819c",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "DARPA DSO",
-  "program": "Liquid Surge DARPA-PA-25-07-05",
-  "category": "Federal",
-  "deadline": "abstract 2026-11-03 (passed), full 2026-12-14 4:00 PM ET",
-  "next_deadline": "2026-12-14",
-  "status": "open",
-  "award": "Up to $995K per award (Phase 1 $550K, Phase 2 option $445K), 18 months (9 plus 9), OT",
-  "summary": "A standing NIH announcement, open to the usual activity codes.",
-  "eligibility": "",
-  "link": "https://www.darpa.mil/research/programs/liquid-surge",
-  "first_seen": "2026-10-23"
- },
- {
-  "sponsor": "Lloyd's Register Foundation",
-  "program": "Small Grants Programme",
-  "category": "Foundation",
-  "deadline": "2026-12-14",
-  "next_deadline": "2026-12-14",
-  "status": "open",
-  "award": "Up to GBP 10K per award, up to 12 months",
-  "summary": "A private foundation grant.",
-  "eligibility": "",
-  "link": "https://www.lrfoundation.org.uk/",
-  "first_seen": "2026-11-06"
- },
- {
-  "sponsor": "NIH NHGRI",
-  "program": "IGVF Computational Modeling RFA-HG-27-010",
-  "category": "Federal",
-  "deadline": "2026-12-14",
-  "next_deadline": "2026-12-14",
-  "status": "open",
-  "award": "Up to $800K direct costs (application budget cap), up to 5 years, about 5 awards",
-  "summary": "An NIH request for applications, one topic and a fixed pot.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/c223b7bc-1da4-4533-a09f-d35659e6d29b",
-  "first_seen": "2026-10-14"
- },
- {
   "sponsor": "AFAR",
   "program": "Grants for Junior Faculty and Sagol GerOmic Award",
   "category": "Nonprofit",
@@ -2977,6 +2912,32 @@
   "first_seen": "2026-10-26"
  },
  {
+  "sponsor": "ACL NIDILRR",
+  "program": "FIP Development HHS-2027-ACL-NIDILRR-IFDV-0304 (forecast)",
+  "category": "Federal",
+  "deadline": "est 2026-12-14",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$245K to $250K per award, about 8 awards (forecast)",
+  "summary": "A disability and rehabilitation research project, three years.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/9179a04a-da76-447f-8d23-3a5e899ddd47",
+  "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "ACL NIDILRR",
+  "program": "FIP Research HHS-2027-ACL-NIDILRR-IFRE-0303 (forecast)",
+  "category": "Federal",
+  "deadline": "est 2026-12-14",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$245K to $250K per award, 36 months, about 8 awards (forecast)",
+  "summary": "A disability and rehabilitation research project, three years.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/23540a91-8dc4-454a-89d1-9ecc031b819c",
+  "first_seen": "2026-10-14"
+ },
+ {
   "sponsor": "ACLS",
   "program": "Digital Justice Grants (unverified)",
   "category": "University",
@@ -3498,6 +3459,19 @@
  },
  {
   "sponsor": "DARPA DSO",
+  "program": "Liquid Surge DARPA-PA-25-07-05",
+  "category": "Federal",
+  "deadline": "abstract 2026-11-03 (passed), full 2026-12-14 4:00 PM ET",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $995K per award (Phase 1 $550K, Phase 2 option $445K), 18 months (9 plus 9), OT",
+  "summary": "A standing NIH announcement, open to the usual activity codes.",
+  "eligibility": "",
+  "link": "https://www.darpa.mil/research/programs/liquid-surge",
+  "first_seen": "2026-10-23"
+ },
+ {
+  "sponsor": "DARPA DSO",
   "program": "Altered B Proposers Day DARPA-SN-27-20",
   "category": "Federal",
   "deadline": "registration 2026-12-08 5 PM ET",
@@ -3874,6 +3848,19 @@
   "first_seen": "2026-10-14"
  },
  {
+  "sponsor": "Lloyd's Register Foundation",
+  "program": "Small Grants Programme",
+  "category": "Foundation",
+  "deadline": "2026-12-14",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to GBP 10K per award, up to 12 months",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://www.lrfoundation.org.uk/",
+  "first_seen": "2026-11-06"
+ },
+ {
   "sponsor": "MathWorks",
   "program": "Research Support CFP Fall 2026",
   "category": "Industry",
@@ -4079,6 +4066,19 @@
   "summary": "A full-scale research project, usually four to five years.",
   "eligibility": "",
   "link": "https://simpler.grants.gov/opportunity/e4e8aa66-546b-4bf7-994e-395c11b8b7cf",
+  "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "NIH NHGRI",
+  "program": "IGVF Computational Modeling RFA-HG-27-010",
+  "category": "Federal",
+  "deadline": "2026-12-14",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $800K direct costs (application budget cap), up to 5 years, about 5 awards",
+  "summary": "An NIH request for applications, one topic and a fixed pot.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/c223b7bc-1da4-4533-a09f-d35659e6d29b",
   "first_seen": "2026-10-14"
  },
  {

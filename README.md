@@ -1,7 +1,7 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **140 open now, 89 rolling**, out of
+industry, swept twice a week. **135 open now, 89 rolling**, out of
 360 tracked, plus a watchlist of 286 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
@@ -10,17 +10,12 @@ industry, swept twice a week. **140 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-13 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-15 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-14 | ACL NIDILRR | [FIP Development HHS-2027-ACL-NIDILRR-IFDV-0304 (forecast)](https://simpler.grants.gov/opportunity/9179a04a-da76-447f-8d23-3a5e899ddd47) | Federal | $245K to $250K per award, about 8 awards (forecast) |
-| 2026-12-14 | ACL NIDILRR | [FIP Research HHS-2027-ACL-NIDILRR-IFRE-0303 (forecast)](https://simpler.grants.gov/opportunity/23540a91-8dc4-454a-89d1-9ecc031b819c) | Federal | $245K to $250K per award, 36 months, about 8 awards (forecast) |
-| 2026-12-14 | DARPA DSO | [Liquid Surge DARPA-PA-25-07-05](https://www.darpa.mil/research/programs/liquid-surge) | Federal | Up to $995K per award (Phase 1 $550K, Phase 2 option $445K), 18 months (9 plus 9), OT |
-| 2026-12-14 | Lloyd's Register Foundation | [Small Grants Programme](https://www.lrfoundation.org.uk/) | Foundation | Up to GBP 10K per award, up to 12 months |
-| 2026-12-14 | NIH NHGRI | [IGVF Computational Modeling RFA-HG-27-010](https://simpler.grants.gov/opportunity/c223b7bc-1da4-4533-a09f-d35659e6d29b) | Federal | Up to $800K direct costs (application budget cap), up to 5 years, about 5 awards |
 | 2026-12-15 | AFAR | [Grants for Junior Faculty and Sagol GerOmic Award](https://www.afar.org/funding-opportunities) | Nonprofit | Up to $160K per award, 1 to 2 years |
 | 2026-12-15 | Biswas Family Foundation | [Fast Grants Cycle 2 (opened 2026-11-15)](https://www.biswasfamilyfoundation.org/science/fast-grants) | Foundation | $25K, $50K or $100K one time gift, 12 months, 15% indirect cap |
 | 2026-12-15 | DCASE | [DCASE2027 task proposals intent 12-10](https://dcase.community/articles/call-for-task-proposals-for-dcase2027) |  | N/a (task organization, no funding) |
