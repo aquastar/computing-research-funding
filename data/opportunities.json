@@ -1,57 +1,5 @@
 [
  {
-  "sponsor": "AFAR",
-  "program": "Grants for Junior Faculty and Sagol GerOmic Award",
-  "category": "Nonprofit",
-  "deadline": "LOI 2026-12-15",
-  "next_deadline": "2026-12-15",
-  "status": "open",
-  "award": "Up to $160K per award, 1 to 2 years",
-  "summary": "A nonprofit grant.",
-  "eligibility": "",
-  "link": "https://www.afar.org/funding-opportunities",
-  "first_seen": "2026-10-23"
- },
- {
-  "sponsor": "Biswas Family Foundation",
-  "program": "Fast Grants Cycle 2 (opened 2026-11-15)",
-  "category": "Foundation",
-  "deadline": "2026-12-15",
-  "next_deadline": "2026-12-15",
-  "status": "open",
-  "award": "$25K, $50K or $100K one time gift, 12 months, 15% indirect cap",
-  "summary": "A private foundation grant.",
-  "eligibility": "",
-  "link": "https://www.biswasfamilyfoundation.org/science/fast-grants",
-  "first_seen": "2026-11-20"
- },
- {
-  "sponsor": "DCASE",
-  "program": "DCASE2027 task proposals intent 12-10",
-  "category": "",
-  "deadline": "2026-12-15",
-  "next_deadline": "2026-12-15",
-  "status": "open",
-  "award": "N/a (task organization, no funding)",
-  "summary": "",
-  "eligibility": "",
-  "link": "https://dcase.community/articles/call-for-task-proposals-for-dcase2027",
-  "first_seen": "2026-11-13"
- },
- {
-  "sponsor": "NSF",
-  "program": "TechAccess NSF 26-508 (limited)",
-  "category": "Federal",
-  "deadline": "LOI 2026-12-15",
-  "next_deadline": "2026-12-15",
-  "status": "open",
-  "award": "$1M per year for 3 years (possible 4th year) per Coordination Hub",
-  "summary": "An NSF solicitation with its own topic and deadline.",
-  "eligibility": "",
-  "link": "https://www.nsf.gov/funding/opportunities/techaccess-ai-ready-america/nsf26-508/solicitation",
-  "first_seen": "2026-10-09"
- },
- {
   "sponsor": "Microsoft Research",
   "program": "Research Fellowship 2027 (not yet posted)",
   "category": "Industry",
@@ -2964,6 +2912,19 @@
   "first_seen": "2026-10-16"
  },
  {
+  "sponsor": "AFAR",
+  "program": "Grants for Junior Faculty and Sagol GerOmic Award",
+  "category": "Nonprofit",
+  "deadline": "LOI 2026-12-15",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $160K per award, 1 to 2 years",
+  "summary": "A nonprofit grant.",
+  "eligibility": "",
+  "link": "https://www.afar.org/funding-opportunities",
+  "first_seen": "2026-10-23"
+ },
+ {
   "sponsor": "AFOSR",
   "program": "FY2027 YIP FA955026S0003",
   "category": "Federal",
@@ -3354,6 +3315,19 @@
   "first_seen": "2026-10-14"
  },
  {
+  "sponsor": "Biswas Family Foundation",
+  "program": "Fast Grants Cycle 2 (opened 2026-11-15)",
+  "category": "Foundation",
+  "deadline": "2026-12-15",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$25K, $50K or $100K one time gift, 12 months, 15% indirect cap",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://www.biswasfamilyfoundation.org/science/fast-grants",
+  "first_seen": "2026-11-20"
+ },
+ {
   "sponsor": "Blavatnik",
   "program": "National Awards 2027 (limited, unverified)",
   "category": "Foundation",
@@ -3560,6 +3534,19 @@
   "eligibility": "",
   "link": "https://www.stonybrook.edu/proposal-development/funding-opportunities/limited-competitions/_current-competitions/darpa-ai-forge-cycle-2.html",
   "first_seen": "2026-11-02"
+ },
+ {
+  "sponsor": "DCASE",
+  "program": "DCASE2027 task proposals intent 12-10",
+  "category": "",
+  "deadline": "2026-12-15",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "N/a (task organization, no funding)",
+  "summary": "",
+  "eligibility": "",
+  "link": "https://dcase.community/articles/call-for-task-proposals-for-dcase2027",
+  "first_seen": "2026-11-13"
  },
  {
   "sponsor": "Dept of the Air Force",
@@ -4287,6 +4274,19 @@
   "summary": "An NSF solicitation with its own topic and deadline.",
   "eligibility": "",
   "link": "https://www.nsf.gov/funding/opportunities/nsf-finders-foundry-national-science-foundation-fostering-interdisciplinary",
+  "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "NSF",
+  "program": "TechAccess NSF 26-508 (limited)",
+  "category": "Federal",
+  "deadline": "LOI 2026-12-15",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$1M per year for 3 years (possible 4th year) per Coordination Hub",
+  "summary": "An NSF solicitation with its own topic and deadline.",
+  "eligibility": "",
+  "link": "https://www.nsf.gov/funding/opportunities/techaccess-ai-ready-america/nsf26-508/solicitation",
   "first_seen": "2026-10-09"
  },
  {
