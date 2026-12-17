@@ -1,7 +1,7 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **131 open now, 89 rolling**, out of
+industry, swept twice a week. **129 open now, 89 rolling**, out of
 360 tracked, plus a watchlist of 286 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
@@ -10,14 +10,12 @@ industry, swept twice a week. **131 open now, 89 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-16 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-17 (brief of 2026-12-04). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-16 | Microsoft Research | [Research Fellowship 2027 (not yet posted)](https://www.microsoft.com/en-us/research/academic-program/microsoft-research-fellowship/how-to-apply/) | Industry | $47K stipend for US fellows, 1 year (2026 cycle figure) |
-| 2026-12-16 | NEH | [Public Humanities Projects](https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9) | Federal | Planning up to $75K, up to 24 months, Implementation up to $500K (Chairman's Special up to $2M), 12 to 48 months |
 | 2026-12-17 | DOE | [RFI 892431-27-RFI-0001 cryogenic and quantum classical HPC testbeds](https://sam.gov/opp/5d74304ff75846808d167850608650dc/view) | Federal | N/a (RFI, no award) |
 | 2026-12-17 | Mozilla Foundation | [Fellowship 2027 to 2028 (unverified)](https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/) | Foundation | $100K Embedded or $125K Independent per fellow (incl $25K project budget), 12 months |
 | 2026-12-18 | DARPA DSO | [DSO Pitch Day 2027 DARPA-PA-27-03](https://sam.gov/opp/abf3c4b2ab804723a3c40ab2a1ff63c0/view) | Federal | Up to $400K per award, 9 months, Research OT |

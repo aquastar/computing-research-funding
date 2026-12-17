@@ -1,31 +1,5 @@
 [
  {
-  "sponsor": "Microsoft Research",
-  "program": "Research Fellowship 2027 (not yet posted)",
-  "category": "Industry",
-  "deadline": "expected 2026-12-16",
-  "next_deadline": "2026-12-16",
-  "status": "open",
-  "award": "$47K stipend for US fellows, 1 year (2026 cycle figure)",
-  "summary": "Supports a named individual rather than a project.",
-  "eligibility": "",
-  "link": "https://www.microsoft.com/en-us/research/academic-program/microsoft-research-fellowship/how-to-apply/",
-  "first_seen": "2026-10-09"
- },
- {
-  "sponsor": "NEH",
-  "program": "Public Humanities Projects",
-  "category": "Federal",
-  "deadline": "2026-12-16",
-  "next_deadline": "2026-12-16",
-  "status": "open",
-  "award": "Planning up to $75K, up to 24 months, Implementation up to $500K (Chairman's Special up to $2M), 12 to 48 months",
-  "summary": "A federal research call.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
-  "first_seen": "2026-10-23"
- },
- {
   "sponsor": "DOE",
   "program": "RFI 892431-27-RFI-0001 cryogenic and quantum classical HPC testbeds",
   "category": "Federal",
@@ -3887,6 +3861,19 @@
   "first_seen": "2026-11-20"
  },
  {
+  "sponsor": "Microsoft Research",
+  "program": "Research Fellowship 2027 (not yet posted)",
+  "category": "Industry",
+  "deadline": "expected 2026-12-16",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$47K stipend for US fellows, 1 year (2026 cycle figure)",
+  "summary": "Supports a named individual rather than a project.",
+  "eligibility": "",
+  "link": "https://www.microsoft.com/en-us/research/academic-program/microsoft-research-fellowship/how-to-apply/",
+  "first_seen": "2026-10-09"
+ },
+ {
   "sponsor": "Moonshot AI",
   "program": "Kimi for Science first cohort",
   "category": "Industry",
@@ -3949,6 +3936,19 @@
   "summary": "A nonprofit grant.",
   "eligibility": "",
   "link": "https://www.nationalacademies.org/our-work/rap/for-applicants",
+  "first_seen": "2026-10-23"
+ },
+ {
+  "sponsor": "NEH",
+  "program": "Public Humanities Projects",
+  "category": "Federal",
+  "deadline": "2026-12-16",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Planning up to $75K, up to 24 months, Implementation up to $500K (Chairman's Special up to $2M), 12 to 48 months",
+  "summary": "A federal research call.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
   "first_seen": "2026-10-23"
  },
  {
