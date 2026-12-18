@@ -2286,5 +2286,53 @@
   "link_verified": true,
   "cycle": "Cohorts, first closed 2026-12-08",
   "access": "open"
+ },
+ {
+  "funder": "Sampura Research (alignment judge dataset RFPs)",
+  "category": "ai_safety_interp",
+  "link": "https://sampura.org/leaderboard/",
+  "link_verified": true,
+  "cycle": "Occasional RFPs, first seen Dec 2026",
+  "access": "open"
+ },
+ {
+  "funder": "Research Software Catalyst Fund",
+  "category": "foundation_general",
+  "link": "https://researchsoftwarecatalyst.fund/",
+  "link_verified": true,
+  "cycle": "Periodic calls, round closing 2026-12-31",
+  "access": "open"
+ },
+ {
+  "funder": "Naval Engineering Education Consortium NEEC (NAVSEA Warfare Centers)",
+  "category": "defense_niche",
+  "link": "https://simpler.grants.gov/search?query=NEEC",
+  "link_verified": true,
+  "cycle": "Annual NOFO in Dec, due late Jan",
+  "access": "open"
+ },
+ {
+  "funder": "NSF Quantum+X Grand Research Challenge",
+  "category": "prize_challenge",
+  "link": "https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x",
+  "link_verified": true,
+  "cycle": "Multi phase prize 2026 to 2030, sector tracks open in 2027",
+  "access": "open"
+ },
+ {
+  "funder": "Mozilla Data Collective competitions",
+  "category": "prize_challenge",
+  "link": "https://competitions.mozilladatacollective.com/",
+  "link_verified": true,
+  "cycle": "Irregular speech and audio data competitions",
+  "access": "open"
+ },
+ {
+  "funder": "TTS GSA federal challenge list",
+  "category": "prize_challenge",
+  "link": "https://tts.gsa.gov/challenges/find-active-challenge/",
+  "link_verified": true,
+  "cycle": "Continuous listing",
+  "access": "open"
  }
 ]
