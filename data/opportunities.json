@@ -1,57 +1,5 @@
 [
  {
-  "sponsor": "DARPA DSO",
-  "program": "DSO Pitch Day 2027 DARPA-PA-27-03",
-  "category": "Federal",
-  "deadline": "abstract 2026-12-18 12:00 PM ET",
-  "next_deadline": "2026-12-18",
-  "status": "open",
-  "award": "Up to $400K per award, 9 months, Research OT",
-  "summary": "A standing NIH announcement, open to the usual activity codes.",
-  "eligibility": "",
-  "link": "https://sam.gov/opp/abf3c4b2ab804723a3c40ab2a1ff63c0/view",
-  "first_seen": "2026-12-04"
- },
- {
-  "sponsor": "DARPA MXO",
-  "program": "APM DARPA-PS-26-141",
-  "category": "Federal",
-  "deadline": "abstract 2026-10-28 (passed, extended by Amendment 01), full 2026-12-18 1 PM ET",
-  "next_deadline": "2026-12-18",
-  "status": "open",
-  "award": "Not stated per award, OT for Prototype, 36 months (Phase I 12 plus Phase II 24)",
-  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
-  "eligibility": "",
-  "link": "https://www.bwcoconsulting.com/fod/darpa-apm-darpa-ps-26-141",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "NIST CHIPS",
-  "program": "CRDO BAA 2025-NIST-CHIPS-CRDO-01",
-  "category": "Federal",
-  "deadline": "closed 2026-09-15, expected Nov 2026 reopening not yet posted on grants.gov as of 2026-12-18",
-  "next_deadline": "2026-12-18",
-  "status": "open",
-  "award": "R&D path budgets at least $10M, 5 years",
-  "summary": "A standing call across the office's whole portfolio, white paper first.",
-  "eligibility": "",
-  "link": "https://www.nist.gov/chips/chips-rd-funding-opportunities",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "NSF",
-  "program": "ELEGANT OTA",
-  "category": "Federal",
-  "deadline": "2026-12-18",
-  "next_deadline": "2026-12-18",
-  "status": "open",
-  "award": "",
-  "summary": "An NSF solicitation with its own topic and deadline.",
-  "eligibility": "",
-  "link": "https://www.nsf.gov/tip/elegant",
-  "first_seen": "2026-10-09"
- },
- {
   "sponsor": "Cooperative AI Foundation",
   "program": "2027 Cooperative AI PhD Fellowship (students)",
   "category": "Foundation",
@@ -3562,6 +3510,19 @@
   "first_seen": "2026-11-20"
  },
  {
+  "sponsor": "DARPA DSO",
+  "program": "DSO Pitch Day 2027 DARPA-PA-27-03",
+  "category": "Federal",
+  "deadline": "abstract 2026-12-18 12:00 PM ET",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Up to $400K per award, 9 months, Research OT",
+  "summary": "A standing NIH announcement, open to the usual activity codes.",
+  "eligibility": "",
+  "link": "https://sam.gov/opp/abf3c4b2ab804723a3c40ab2a1ff63c0/view",
+  "first_seen": "2026-12-04"
+ },
+ {
   "sponsor": "DARPA IPTO",
   "program": "Intrinsic Market Resilience DARPA-PS-26-138",
   "category": "Federal",
@@ -3612,6 +3573,19 @@
   "eligibility": "",
   "link": "https://sam.gov/opp/e4ea14eef4df480ea295f13b6b2159ea/view",
   "first_seen": "2026-11-06"
+ },
+ {
+  "sponsor": "DARPA MXO",
+  "program": "APM DARPA-PS-26-141",
+  "category": "Federal",
+  "deadline": "abstract 2026-10-28 (passed, extended by Amendment 01), full 2026-12-18 1 PM ET",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Not stated per award, OT for Prototype, 36 months (Phase I 12 plus Phase II 24)",
+  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
+  "eligibility": "",
+  "link": "https://www.bwcoconsulting.com/fod/darpa-apm-darpa-ps-26-141",
+  "first_seen": "2026-10-14"
  },
  {
   "sponsor": "DARPA STO",
@@ -4368,6 +4342,19 @@
   "first_seen": "2026-10-16"
  },
  {
+  "sponsor": "NIST CHIPS",
+  "program": "CRDO BAA 2025-NIST-CHIPS-CRDO-01",
+  "category": "Federal",
+  "deadline": "closed 2026-09-15, expected Nov 2026 reopening not yet posted on grants.gov as of 2026-12-18",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "R&D path budgets at least $10M, 5 years",
+  "summary": "A standing call across the office's whole portfolio, white paper first.",
+  "eligibility": "",
+  "link": "https://www.nist.gov/chips/chips-rd-funding-opportunities",
+  "first_seen": "2026-10-14"
+ },
+ {
   "sponsor": "NOAA OAR CPO",
   "program": "ESSSP NOAA-OAR-CPO-2026-33326",
   "category": "Federal",
@@ -4482,6 +4469,19 @@
   "summary": "An NSF solicitation with its own topic and deadline.",
   "eligibility": "",
   "link": "https://www.nsf.gov/funding/opportunities/techaccess-ai-ready-america/nsf26-508/solicitation",
+  "first_seen": "2026-10-09"
+ },
+ {
+  "sponsor": "NSF",
+  "program": "ELEGANT OTA",
+  "category": "Federal",
+  "deadline": "2026-12-18",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "An NSF solicitation with its own topic and deadline.",
+  "eligibility": "",
+  "link": "https://www.nsf.gov/tip/elegant",
   "first_seen": "2026-10-09"
  },
  {

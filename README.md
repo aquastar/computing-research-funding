@@ -1,7 +1,7 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **147 open now, 80 rolling**, out of
+industry, swept twice a week. **143 open now, 80 rolling**, out of
 377 tracked, plus a watchlist of 292 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
@@ -10,16 +10,12 @@ industry, swept twice a week. **147 open now, 80 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-18 (brief of 2026-12-18). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-19 (brief of 2026-12-18). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-18 | DARPA DSO | [DSO Pitch Day 2027 DARPA-PA-27-03](https://sam.gov/opp/abf3c4b2ab804723a3c40ab2a1ff63c0/view) | Federal | Up to $400K per award, 9 months, Research OT |
-| 2026-12-18 | DARPA MXO | [APM DARPA-PS-26-141](https://www.bwcoconsulting.com/fod/darpa-apm-darpa-ps-26-141) | Federal | Not stated per award, OT for Prototype, 36 months (Phase I 12 plus Phase II 24) |
-| 2026-12-18 | NIST CHIPS | [CRDO BAA 2025-NIST-CHIPS-CRDO-01](https://www.nist.gov/chips/chips-rd-funding-opportunities) | Federal | R&D path budgets at least $10M, 5 years |
-| 2026-12-18 | NSF | [ELEGANT OTA](https://www.nsf.gov/tip/elegant) | Federal |  |
 | 2026-12-20 | Cooperative AI Foundation | [2027 Cooperative AI PhD Fellowship (students)](https://www.cooperativeai.com/phd-fellowship/2027) | Foundation | No stipend, $7K per year compute and conference plus $600, 1 year renewable |
 | 2026-12-21 | DOT FHWA | [EAR FY2027 Data Science BAA 693JJ3-27-BAA-0002 (issued 2026-11-04, Amd 1 11-09)](https://sam.gov/opp/dbb8610684ae4d96ba6eaea1bf1f2358/view) |  | $500K to $1M base, up to $2M to $5.5M with options, 60 months, 1 to 2 contracts |
 | 2026-12-21 | NGA | [BIG-ST Topic 7 SAM response date](https://sam.gov/opp/67769acbe71f480e83992cac93de6853/view) |  |  |
