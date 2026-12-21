@@ -1,7 +1,7 @@
 # Computing research funding
 
 Open calls for research funding in AI and computing, from federal agencies, foundations and
-industry, swept twice a week. **143 open now, 80 rolling**, out of
+industry, swept twice a week. **142 open now, 80 rolling**, out of
 377 tracked, plus a watchlist of 292 funders checked on every sweep.
 
 **Browse it as a website:** [https://zhiqian.ai/funding](https://zhiqian.ai/funding)
@@ -10,13 +10,12 @@ industry, swept twice a week. **143 open now, 80 rolling**, out of
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-19 (brief of 2026-12-18). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
+Last synced 2026-12-21 (brief of 2026-12-18). Entries marked unverified were not confirmed against a primary page. The sponsor site is the authority; this is only an index.
 
 ## Open calls, soonest first
 
 | Deadline | Sponsor | Program | Type | Award |
 |---|---|---|---|---|
-| 2026-12-20 | Cooperative AI Foundation | [2027 Cooperative AI PhD Fellowship (students)](https://www.cooperativeai.com/phd-fellowship/2027) | Foundation | No stipend, $7K per year compute and conference plus $600, 1 year renewable |
 | 2026-12-21 | DOT FHWA | [EAR FY2027 Data Science BAA 693JJ3-27-BAA-0002 (issued 2026-11-04, Amd 1 11-09)](https://sam.gov/opp/dbb8610684ae4d96ba6eaea1bf1f2358/view) |  | $500K to $1M base, up to $2M to $5.5M with options, 60 months, 1 to 2 contracts |
 | 2026-12-21 | NGA | [BIG-ST Topic 7 SAM response date](https://sam.gov/opp/67769acbe71f480e83992cac93de6853/view) |  |  |
 | 2026-12-26 | NIH NINDS | [Udall Centers without Walls RM1 RFA-NS-28-016](https://simpler.grants.gov/opportunity/38cdea15-d733-4596-811b-4cc471eb92ad) | Federal | About $1.5M direct per year, 5 years |

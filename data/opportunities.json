@@ -1,18 +1,5 @@
 [
  {
-  "sponsor": "Cooperative AI Foundation",
-  "program": "2027 Cooperative AI PhD Fellowship (students)",
-  "category": "Foundation",
-  "deadline": "2026-12-20 23:59 AoE",
-  "next_deadline": "2026-12-20",
-  "status": "open",
-  "award": "No stipend, $7K per year compute and conference plus $600, 1 year renewable",
-  "summary": "A cooperative agreement, with programme staff involved in the work.",
-  "eligibility": "",
-  "link": "https://www.cooperativeai.com/phd-fellowship/2027",
-  "first_seen": "2026-11-27"
- },
- {
   "sponsor": "DOT FHWA",
   "program": "EAR FY2027 Data Science BAA 693JJ3-27-BAA-0002 (issued 2026-11-04, Amd 1 11-09)",
   "category": "",
@@ -3430,6 +3417,19 @@
   "eligibility": "",
   "link": "https://cohere.com/research/grants",
   "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "Cooperative AI Foundation",
+  "program": "2027 Cooperative AI PhD Fellowship (students)",
+  "category": "Foundation",
+  "deadline": "2026-12-20 23:59 AoE",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "No stipend, $7K per year compute and conference plus $600, 1 year renewable",
+  "summary": "A cooperative agreement, with programme staff involved in the work.",
+  "eligibility": "",
+  "link": "https://www.cooperativeai.com/phd-fellowship/2027",
+  "first_seen": "2026-11-27"
  },
  {
   "sponsor": "Dana Foundation",
