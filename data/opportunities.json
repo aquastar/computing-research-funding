@@ -1,31 +1,5 @@
 [
  {
-  "sponsor": "DOT FHWA",
-  "program": "EAR FY2027 Data Science BAA 693JJ3-27-BAA-0002 (issued 2026-11-04, Amd 1 11-09)",
-  "category": "",
-  "deadline": "concept 2026-12-21 12:00 ET",
-  "next_deadline": "2026-12-21",
-  "status": "open",
-  "award": "$500K to $1M base, up to $2M to $5.5M with options, 60 months, 1 to 2 contracts",
-  "summary": "A standing call across the office's whole portfolio, white paper first.",
-  "eligibility": "",
-  "link": "https://sam.gov/opp/dbb8610684ae4d96ba6eaea1bf1f2358/view",
-  "first_seen": "2026-11-13"
- },
- {
-  "sponsor": "NGA",
-  "program": "BIG-ST Topic 7 SAM response date",
-  "category": "",
-  "deadline": "2026-12-21 11:59 PM ET",
-  "next_deadline": "2026-12-21",
-  "status": "open",
-  "award": "",
-  "summary": "",
-  "eligibility": "",
-  "link": "https://sam.gov/opp/67769acbe71f480e83992cac93de6853/view",
-  "first_seen": "2026-11-27"
- },
- {
   "sponsor": "NIH NINDS",
   "program": "Udall Centers without Walls RM1 RFA-NS-28-016",
   "category": "Federal",
@@ -3731,6 +3705,19 @@
   "first_seen": "2026-11-02"
  },
  {
+  "sponsor": "DOT FHWA",
+  "program": "EAR FY2027 Data Science BAA 693JJ3-27-BAA-0002 (issued 2026-11-04, Amd 1 11-09)",
+  "category": "",
+  "deadline": "concept 2026-12-21 12:00 ET",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$500K to $1M base, up to $2M to $5.5M with options, 60 months, 1 to 2 contracts",
+  "summary": "A standing call across the office's whole portfolio, white paper first.",
+  "eligibility": "",
+  "link": "https://sam.gov/opp/dbb8610684ae4d96ba6eaea1bf1f2358/view",
+  "first_seen": "2026-11-13"
+ },
+ {
   "sponsor": "Eastman Performing Arts Medicine and UR Aging Institute",
   "program": "Pilot Award in Music and Aging (UR internal, 2027 to 2028 cycle not posted)",
   "category": "University",
@@ -4119,6 +4106,19 @@
   "eligibility": "",
   "link": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
   "first_seen": "2026-10-23"
+ },
+ {
+  "sponsor": "NGA",
+  "program": "BIG-ST Topic 7 SAM response date",
+  "category": "",
+  "deadline": "2026-12-21 11:59 PM ET",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "",
+  "eligibility": "",
+  "link": "https://sam.gov/opp/67769acbe71f480e83992cac93de6853/view",
+  "first_seen": "2026-11-27"
  },
  {
   "sponsor": "NIH",
