@@ -2334,5 +2334,29 @@
   "link_verified": true,
   "cycle": "Continuous listing",
   "access": "open"
+ },
+ {
+  "funder": "Salesforce AI Research academic grants",
+  "category": "industry",
+  "link": "https://www.salesforce.com/blog/ai-research-academic-grants/",
+  "link_verified": false,
+  "cycle": "Not stated, blog post 2026-01",
+  "access": "open"
+ },
+ {
+  "funder": "Michael J. Fox Foundation",
+  "category": "disease_foundation",
+  "link": "https://www.michaeljfox.org/grant-funding-opportunities",
+  "link_verified": true,
+  "cycle": "Rolling preproposal windows",
+  "access": "open"
+ },
+ {
+  "funder": "Open Source for Science Fund (Renaissance Philanthropy)",
+  "category": "philanthropy",
+  "link": "https://os4science.org/",
+  "link_verified": true,
+  "cycle": "Calls by theme, first call 2026-05 to 07",
+  "access": "open"
  }
 ]

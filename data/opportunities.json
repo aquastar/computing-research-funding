@@ -39,6 +39,19 @@
   "first_seen": "2026-11-06"
  },
  {
+  "sponsor": "BlueDot Impact",
+  "program": "Rapid Grants",
+  "category": "Nonprofit",
+  "deadline": "rolling (Orientation Fund by 2026-12-31)",
+  "next_deadline": "2026-12-31",
+  "status": "open",
+  "award": "Rapid Grants up to $20K, other tracks $20K to $200K",
+  "summary": "A nonprofit grant.",
+  "eligibility": "",
+  "link": "https://bluedot.org/grants",
+  "first_seen": "2026-11-06"
+ },
+ {
   "sponsor": "Microsoft AI Economy Institute",
   "program": "AIEI Cohort 4 Open Call AI and Jobs",
   "category": "Industry",
@@ -130,6 +143,32 @@
   "first_seen": "2026-11-06"
  },
  {
+  "sponsor": "Anthropic",
+  "program": "AI for Science API credits",
+  "category": "Industry",
+  "deadline": "monthly review, first Monday (next 2027-01-04)",
+  "next_deadline": "2027-01-04",
+  "status": "open",
+  "award": "Up to $20K API credits for 6 months",
+  "summary": "An allocation of compute or model access rather than money.",
+  "eligibility": "",
+  "link": "https://support.claude.com/en/articles/11199177-anthropics-ai-for-science-program",
+  "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "Griffiss Institute and AFRL/RI",
+  "program": "NSF supplement for graduate student intern at AFRL/RI, and AFRL/RI Fellowship senior track",
+  "category": "Nonprofit",
+  "deadline": "rolling (NSF supplement via NSF program manager), VFRP window 2026-10-15 to 2027-01-04",
+  "next_deadline": "2027-01-04",
+  "status": "open",
+  "award": "",
+  "summary": "A center-scale award for a large multi-investigator team.",
+  "eligibility": "",
+  "link": "https://www.griffissinstitute.org/information-institute/",
+  "first_seen": "2026-10-26"
+ },
+ {
   "sponsor": "NSF",
   "program": "Major Research Instrumentation MRI NSF 27-500 (published 2026-11-06, no per-org limit)",
   "category": "Federal",
@@ -177,7 +216,7 @@
   "status": "open",
   "award": "$1.5M 18 months plus $500K option",
   "summary": "A federal research call.",
-  "eligibility": "2026-12-02",
+  "eligibility": "",
   "link": "https://www.dodsbirsttr.mil/topics-app/",
   "first_seen": "2026-12-04"
  },
@@ -190,7 +229,7 @@
   "status": "open",
   "award": "$200K plus $115K option",
   "summary": "A federal research call.",
-  "eligibility": "2026-12-02",
+  "eligibility": "",
   "link": "https://www.dodsbirsttr.mil/topics-app/",
   "first_seen": "2026-12-04"
  },
@@ -216,7 +255,7 @@
   "status": "open",
   "award": "Up to $250K, 7 months",
   "summary": "A federal research call.",
-  "eligibility": "2026-12-02",
+  "eligibility": "",
   "link": "https://www.dodsbirsttr.mil/topics-app/",
   "first_seen": "2026-12-04"
  },
@@ -229,7 +268,7 @@
   "status": "open",
   "award": "$200K 6 months plus $115K option",
   "summary": "A federal research call.",
-  "eligibility": "2026-12-02",
+  "eligibility": "",
   "link": "https://www.dodsbirsttr.mil/topics-app/",
   "first_seen": "2026-12-04"
  },
@@ -242,7 +281,7 @@
   "status": "open",
   "award": "$200K plus $115K option",
   "summary": "A federal research call.",
-  "eligibility": "2026-12-02",
+  "eligibility": "",
   "link": "https://www.dodsbirsttr.mil/topics-app/",
   "first_seen": "2026-12-04"
  },
@@ -255,7 +294,7 @@
   "status": "open",
   "award": "$200K plus $115K option",
   "summary": "A federal research call.",
-  "eligibility": "2026-12-02",
+  "eligibility": "",
   "link": "https://www.dodsbirsttr.mil/topics-app/",
   "first_seen": "2026-12-04"
  },
@@ -351,6 +390,19 @@
   "first_seen": "2026-11-02"
  },
  {
+  "sponsor": "Michael J. Fox Foundation",
+  "program": "2027 Parkinson's Biomarker Innovation and Advancement RFA (issued 2026-11-02)",
+  "category": "Foundation",
+  "deadline": "preproposal windows, current to 2027-01-07, next 2027-01-08 to 03-11",
+  "next_deadline": "2027-01-07",
+  "status": "open",
+  "award": "Scope dependent, up to 24 months",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://www.michaeljfox.org/sites/default/files/media/document/2027%20Biomarkers%20RFA%20Overview_11.02.26.pdf",
+  "first_seen": "2026-12-25"
+ },
+ {
   "sponsor": "NSF",
   "program": "X-Labs AI for Physical Systems",
   "category": "Federal",
@@ -416,6 +468,19 @@
   "first_seen": "2026-10-09"
  },
  {
+  "sponsor": "DARPA IPTO",
+  "program": "DISCO Proposers Day DARPA-SN-27-25 (posted 2026-12-18, listed as early signal on 2026-12-18)",
+  "category": "Federal",
+  "deadline": "registration 2027-01-11 5 PM ET, event 2027-01-27",
+  "next_deadline": "2027-01-11",
+  "status": "open",
+  "award": "Not stated (proposers day)",
+  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
+  "eligibility": "",
+  "link": "https://sam.gov/opp/aaf6f74528894079ba6f1083d367ea95/view",
+  "first_seen": "2026-12-25"
+ },
+ {
   "sponsor": "DOT FHWA",
   "program": "ITS4US Deployment Accelerator 693JJ3-27-BAA-0001 (unverified)",
   "category": "",
@@ -453,6 +518,19 @@
   "eligibility": "",
   "link": "https://github.com/ABKGroup/ISPD27-Contest",
   "first_seen": "2026-11-13"
+ },
+ {
+  "sponsor": "DOE SC",
+  "program": "Genesis Mission Graduate Fellowship DE-FOA-0003673",
+  "category": "Federal",
+  "deadline": "LOI 2026-11-09 (passed), full application 2027-01-12 11:59 PM ET",
+  "next_deadline": "2027-01-12",
+  "status": "open",
+  "award": "$12M to $25M per institutional award, 5 years, 4 to 8 awards",
+  "summary": "Supports a named individual rather than a project.",
+  "eligibility": "",
+  "link": "https://science.osti.gov/grants/FOAs/FOAs/2027/DE-FOA-0003673",
+  "first_seen": "2026-10-09"
  },
  {
   "sponsor": "DARPA DSO",
@@ -533,6 +611,19 @@
   "first_seen": "2026-12-04"
  },
  {
+  "sponsor": "LLNL",
+  "program": "Faculty Mini Sabbatical Program",
+  "category": "Federal",
+  "deadline": "2027-01-15 (Summer 2027 call)",
+  "next_deadline": "2027-01-15",
+  "status": "open",
+  "award": "$15K per month salary for 1 to 3 month visit, travel by host",
+  "summary": "A federal research call.",
+  "eligibility": "",
+  "link": "https://st.llnl.gov/about-us/AEO/university-collaborations",
+  "first_seen": "2026-10-26"
+ },
+ {
   "sponsor": "NIA",
   "program": "2027 Start-Up Challenge and Accelerator (OLD 2026, unverified, COMPETES)",
   "category": "Federal",
@@ -583,6 +674,19 @@
   "eligibility": "",
   "link": "https://www.nih.gov/challenges/semantic-precision-ai-retrieval-knowledge-spark-dbgap-challenge",
   "first_seen": "2026-10-27"
+ },
+ {
+  "sponsor": "NSF TIP and UIDP",
+  "program": "Industry-Integrated PhD Scholars NSF 2624416",
+  "category": "Federal",
+  "deadline": "2027-01-15 for Fall 2027 cohort (partnership application)",
+  "next_deadline": "2027-01-15",
+  "status": "open",
+  "award": "Industry at least $100K per student plus NSF co-funding, 4 years (student $37K stipend, $16K education allowance)",
+  "summary": "A federal research call.",
+  "eligibility": "",
+  "link": "https://uidp.org/i-phd-scholars/",
+  "first_seen": "2026-11-06"
  },
  {
   "sponsor": "NIH ODSS",
@@ -715,6 +819,19 @@
   "first_seen": "2026-10-23"
  },
  {
+  "sponsor": "NIH NIMHD SCHARE",
+  "program": "Whole Person Data Integration (reg 2026-11-23), Digital Twins and Synthetic Data (reg 2027-02-19), Smart Devices and Sensing (reg 2026-12-18)",
+  "category": "Federal",
+  "deadline": "Whole Person submission 2027-01-22 (registration closed 2026-11-23), Digital Twins registration 2027-02-19 and Phase I proposal 2027-04-19, Smart Devices registration closed 2026-12-18 (proposal 2027-02-15)",
+  "next_deadline": "2027-01-22",
+  "status": "open",
+  "award": "$1M prize pool per challenge (Whole Person Phase I 10 x $10K, Digital Twins Phase I $110K to $140K x 4, Smart Devices Phase I 4 x $100K)",
+  "summary": "A federal research call.",
+  "eligibility": "",
+  "link": "https://www.nih.gov/challenges",
+  "first_seen": "2026-10-27"
+ },
+ {
   "sponsor": "Lightcone",
   "program": "Lightcone Commons",
   "category": "Foundation",
@@ -780,6 +897,19 @@
   "first_seen": "2026-10-14"
  },
  {
+  "sponsor": "DOE Office of Science",
+  "program": "Early Career Research Program DE-FOA-0003666 (posted 2026-12-22, ASCR topic 2 Scalable Scientific SI)",
+  "category": "Federal",
+  "deadline": "preapplication 2027-01-28 5 PM ET required, full 2027-04-01 11:59 PM ET",
+  "next_deadline": "2027-01-28",
+  "status": "open",
+  "award": "About $875K per university award, 5 years, 60 to 70 awards",
+  "summary": "Five years for a pre-tenure faculty member, research and teaching together.",
+  "eligibility": "",
+  "link": "https://www.grants.gov/search-results-detail/364471",
+  "first_seen": "2026-12-25"
+ },
+ {
   "sponsor": "Mathers Foundation",
   "program": "Spring 2027 cycle (OLD, standing, limited 3 per institution)",
   "category": "Foundation",
@@ -830,6 +960,32 @@
   "eligibility": "",
   "link": "https://www.alzheimersdata.org/accelerating-research/data-challenges",
   "first_seen": "2026-11-06"
+ },
+ {
+  "sponsor": "Convergent Research and Coefficient Giving",
+  "program": "AI Resilience FRO Open Call (Project Tailwind, opens 2027-01-12)",
+  "category": "Nonprofit",
+  "deadline": "2027-02-01",
+  "next_deadline": "2027-02-01",
+  "status": "open",
+  "award": "Incubation $12K stipend per person plus up to $30K per team, funded FROs $10M to $40M over 1 to 4 years",
+  "summary": "An open call, with the funder setting the topic.",
+  "eligibility": "",
+  "link": "https://www.convergentresearch.org/coefficient-giving-landing-page",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "sponsor": "DOT OST-R",
+  "program": "RFI Transportation Management Systems Data Translation Tool, docket DOT-OST-2026-5050",
+  "category": "",
+  "deadline": "2027-02-01",
+  "next_deadline": "2027-02-01",
+  "status": "open",
+  "award": "Not applicable (RFI)",
+  "summary": "A request for comment, not a funding call.",
+  "eligibility": "",
+  "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25729/transportation-management-systems-data-translation-tool-request-for-information",
+  "first_seen": "2026-12-25"
  },
  {
   "sponsor": "NASA OSTEM",
@@ -905,7 +1061,7 @@
   "status": "open",
   "award": "Up to $2M, 18 months",
   "summary": "A federal research call.",
-  "eligibility": "2027-01-06",
+  "eligibility": "",
   "link": "https://www.dodsbirsttr.mil/topics-app/",
   "first_seen": "2026-12-04"
  },
@@ -916,9 +1072,9 @@
   "deadline": "2027-02-03 12:00 PM ET",
   "next_deadline": "2027-02-03",
   "status": "open",
-  "award": "**2027-01-06 8:00 AM ET**",
+  "award": "Up to $2M, 18 months",
   "summary": "A federal research call.",
-  "eligibility": "2027-01-06",
+  "eligibility": "",
   "link": "https://www.dodsbirsttr.mil/topics-app/",
   "first_seen": "2026-12-04"
  },
@@ -929,9 +1085,9 @@
   "deadline": "2027-02-03 12:00 PM ET",
   "next_deadline": "2027-02-03",
   "status": "open",
-  "award": "**2027-01-06 8:00 AM ET**",
+  "award": "Up to $2M, 24 months",
   "summary": "A federal research call.",
-  "eligibility": "2027-01-06",
+  "eligibility": "",
   "link": "https://www.dodsbirsttr.mil/topics-app/",
   "first_seen": "2026-12-04"
  },
@@ -1170,6 +1326,19 @@
   "first_seen": "2026-10-26"
  },
  {
+  "sponsor": "AMD",
+  "program": "AI and HPC Cluster allocation",
+  "category": "Industry",
+  "deadline": "rolling, quarterly review (current window 2026-11-16 to 2027-02-15, decision 2027-03-15)",
+  "next_deadline": "2027-02-15",
+  "status": "open",
+  "award": "Node-hour cluster allocation for up to 1 year, amount not stated",
+  "summary": "An allocation of compute or model access rather than money.",
+  "eligibility": "",
+  "link": "https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html",
+  "first_seen": "2026-10-14"
+ },
+ {
   "sponsor": "ARIA",
   "program": "Programmable Physiology Rolling Opportunity Seeds (call dated 2026-11-24, non-UK only in exceptional cases)",
   "category": "Public (non-US)",
@@ -1391,6 +1560,19 @@
   "first_seen": "2026-11-06"
  },
  {
+  "sponsor": "Humboldt",
+  "program": "Research Fellowship experienced",
+  "category": "Foundation",
+  "deadline": "closed (November 2026 call reached 800 cap), next call opens 2027-03-15",
+  "next_deadline": "2027-03-15",
+  "status": "open",
+  "award": "EUR 3,600 per month for experienced researchers, 6 to 18 months",
+  "summary": "Supports a named individual rather than a project.",
+  "eligibility": "",
+  "link": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+  "first_seen": "2026-10-14"
+ },
+ {
   "sponsor": "NSF TIP",
   "program": "SBIR/STTR NSF 26-510 (small business only)",
   "category": "Federal",
@@ -1441,6 +1623,19 @@
   "eligibility": "",
   "link": "https://www.arts.gov/grants/research-awards",
   "first_seen": "2026-12-18"
+ },
+ {
+  "sponsor": "NAMM Foundation",
+  "program": "Music Research Grants (music education and workforce)",
+  "category": "Foundation",
+  "deadline": "2027-04-01 (page gives no year, opens February)",
+  "next_deadline": "2027-04-01",
+  "status": "open",
+  "award": "Up to $25K, one time",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://www.nammfoundation.org/node/1494",
+  "first_seen": "2026-12-25"
  },
  {
   "sponsor": "Renee Fleming Neuroarts Investigator Awards",
@@ -1506,6 +1701,32 @@
   "eligibility": "",
   "link": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-012.html",
   "first_seen": "2026-11-27"
+ },
+ {
+  "sponsor": "ACL NIDILRR",
+  "program": "RERC RecTech HHS-2027-ACL-NIDILRR-REGE-0312 and other FY27 forecasts",
+  "category": "Federal",
+  "deadline": "forecast, est. due 2027-04-15 (REGE-0312)",
+  "next_deadline": "2027-04-15",
+  "status": "open",
+  "award": "Grants.gov ceiling $975K, floor $970K (forecast)",
+  "summary": "A disability and rehabilitation research project, three years.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/search?query=NIDILRR",
+  "first_seen": "2026-11-02"
+ },
+ {
+  "sponsor": "ACL NIDILRR",
+  "program": "FY2027 forecasts incl RERC Blind Low Vision REGE-0313, KT DPKT-0310",
+  "category": "Federal",
+  "deadline": "forecast, est. due 2027-04-22 (REGE-0313)",
+  "next_deadline": "2027-04-22",
+  "status": "open",
+  "award": "One award, grants.gov ceiling $975K, 60 months (five 12 month budget periods)",
+  "summary": "A disability and rehabilitation research project, three years.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/search?query=NIDILRR",
+  "first_seen": "2026-10-16"
  },
  {
   "sponsor": "DARPA MXO",
@@ -1651,6 +1872,19 @@
   "first_seen": "2026-10-09"
  },
  {
+  "sponsor": "DOE SC",
+  "program": "Genesis Mission FY27 Phase I and II competition (expected)",
+  "category": "Federal",
+  "deadline": "rolling to 2027-09-30 (DE-FOA-0003612 open, FY27 second Phase I and II competition by amendment planned)",
+  "next_deadline": "2027-09-30",
+  "status": "open",
+  "award": "$500K to $16M per award (grants.gov), cost share required",
+  "summary": "An open competition judged on results, not on a proposal.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/0228b895-9cb3-4160-8acc-58709e75c3c7",
+  "first_seen": "2026-10-14"
+ },
+ {
   "sponsor": "NIH BRAIN",
   "program": "TMM R01 RFA-DA-27-004",
   "category": "Federal",
@@ -1701,6 +1935,19 @@
   "eligibility": "",
   "link": "https://sam.gov/opp/c7f31dfc2c2845a7b21fb96a4da930cc/view",
   "first_seen": "2026-12-04"
+ },
+ {
+  "sponsor": "DEVCOM Analysis Center",
+  "program": "Applied Research BAA (unverified)",
+  "category": "",
+  "deadline": "2028-01-04 (W911NF-23-S-0003 open, verified on grants.gov)",
+  "next_deadline": "2028-01-04",
+  "status": "open",
+  "award": "",
+  "summary": "A standing call across the office's whole portfolio, white paper first.",
+  "eligibility": "",
+  "link": "not stated|whitepaper about 5 pp, full technical proposal no page limit stated|none",
+  "first_seen": "2026-11-02"
  },
  {
   "sponsor": "NOAA NESDIS",
@@ -1820,32 +2067,6 @@
   "first_seen": "2026-11-06"
  },
  {
-  "sponsor": "ACL NIDILRR",
-  "program": "FY2027 forecasts incl RERC Blind Low Vision REGE-0313, KT DPKT-0310",
-  "category": "Federal",
-  "deadline": "TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A disability and rehabilitation research project, three years.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/search?query=NIDILRR",
-  "first_seen": "2026-10-16"
- },
- {
-  "sponsor": "ACL NIDILRR",
-  "program": "RERC RecTech HHS-2027-ACL-NIDILRR-REGE-0312 and other FY27 forecasts",
-  "category": "Federal",
-  "deadline": "TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "$970K to $975K",
-  "summary": "A disability and rehabilitation research project, three years.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/search?query=NIDILRR",
-  "first_seen": "2026-11-02"
- },
- {
   "sponsor": "AFOSR",
   "program": "Open BAA FA955026S0001",
   "category": "Federal",
@@ -1865,7 +2086,7 @@
   "deadline": "rolling",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "Not stated (funding plus dedicated engineering team)",
   "summary": "A private foundation grant.",
   "eligibility": "",
   "link": "https://www.aialignmentfoundation.org/approach/apply",
@@ -1937,39 +2158,13 @@
   "first_seen": "2026-10-16"
  },
  {
-  "sponsor": "ARPA-H",
-  "program": "ASCENT-IBO ARPA-H-SN-26-158 (unverified)",
-  "category": "Federal",
-  "deadline": "TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A federal research call.",
-  "eligibility": "",
-  "link": "https://arpa-h.gov/explore-funding/initiatives-and-sprints/ascent-ibo/faqs",
-  "first_seen": "2026-10-16"
- },
- {
-  "sponsor": "BlueDot Impact",
-  "program": "Rapid Grants",
-  "category": "Nonprofit",
-  "deadline": "rolling",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A nonprofit grant.",
-  "eligibility": "",
-  "link": "https://bluedot.org/grants",
-  "first_seen": "2026-11-06"
- },
- {
   "sponsor": "Center on Long-Term Risk",
   "program": "CLR Fund",
   "category": "Nonprofit",
   "deadline": "rolling",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "Not stated (past grants range about $7K to $100K)",
   "summary": "A nonprofit grant.",
   "eligibility": "",
   "link": "https://longtermrisk.org/grantmaking/",
@@ -1995,23 +2190,10 @@
   "deadline": "rolling",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "Not stated (research gifts)",
   "summary": "Supports a meeting rather than research.",
   "eligibility": "",
   "link": "https://research.cisco.com/open-rfps",
-  "first_seen": "2026-10-16"
- },
- {
-  "sponsor": "Coefficient Giving",
-  "program": "Navigating Transformative AI rolling funds (Technical AI Safety RFP closed)",
-  "category": "Nonprofit",
-  "deadline": "rolling",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "An open call, with the funder setting the topic.",
-  "eligibility": "",
-  "link": "https://coefficientgiving.org/funds/navigating-transformative-ai/",
   "first_seen": "2026-10-16"
  },
  {
@@ -2021,7 +2203,7 @@
   "deadline": "anytime",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "No direct funding (Convergent matches FRO ideas with funders)",
   "summary": "A nonprofit grant.",
   "eligibility": "",
   "link": "https://www.convergentresearch.org/get-involved",
@@ -2054,6 +2236,19 @@
   "first_seen": "2026-11-02"
  },
  {
+  "sponsor": "DARPA",
+  "program": "YFA 2027 (not yet posted)",
+  "category": "Federal",
+  "deadline": "none (Cycle 2 solicitation not posted)",
+  "next_deadline": "",
+  "status": "rolling",
+  "award": "Up to $500K over 24 month base, plus $500K 12 month Director's Fellowship option and $225K grad student option, max $1.225M",
+  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
+  "eligibility": "",
+  "link": "https://www.darpa.mil/work-with-us/for-universities/young-faculty-award",
+  "first_seen": "2026-10-14"
+ },
+ {
   "sponsor": "DARPA NSF",
   "program": "AI Forge (no solicitation yet)",
   "category": "Federal",
@@ -2067,32 +2262,6 @@
   "first_seen": "2026-10-14"
  },
  {
-  "sponsor": "DEVCOM Analysis Center",
-  "program": "Applied Research BAA (unverified)",
-  "category": "",
-  "deadline": "about 2028-01",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A standing call across the office's whole portfolio, white paper first.",
-  "eligibility": "",
-  "link": "none",
-  "first_seen": "2026-11-02"
- },
- {
-  "sponsor": "DOE SC",
-  "program": "Genesis Mission FY27 Phase I and II competition (expected)",
-  "category": "Federal",
-  "deadline": "TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "An open competition judged on results, not on a proposal.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/0228b895-9cb3-4160-8acc-58709e75c3c7",
-  "first_seen": "2026-10-14"
- },
- {
   "sponsor": "EA Funds",
   "program": "Transformative AI Fund",
   "category": "Nonprofit",
@@ -2103,19 +2272,6 @@
   "summary": "A nonprofit grant.",
   "eligibility": "",
   "link": "https://funds.effectivealtruism.org/funds/transformative-ai",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "Empire AI",
-  "program": "next compute allocation RFP (expected)",
-  "category": "University",
-  "deadline": "TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "An allocation of compute or model access rather than money.",
-  "eligibility": "",
-  "link": "https://docs.ccr.buffalo.edu/en/latest/howto/empireai/",
   "first_seen": "2026-10-14"
  },
  {
@@ -2145,19 +2301,6 @@
   "first_seen": "2026-10-16"
  },
  {
-  "sponsor": "FNIH",
-  "program": "Music as Medicine (2026 closed)",
-  "category": "Foundation",
-  "deadline": "next cycle TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A private foundation grant.",
-  "eligibility": "",
-  "link": "https://fnih.org/our-programs/powering-science/music-as-medicine/",
-  "first_seen": "2026-10-14"
- },
- {
   "sponsor": "Genesis Mission Consortium",
   "program": "industry compute pledges (no route yet)",
   "category": "Federal",
@@ -2182,19 +2325,6 @@
   "eligibility": "",
   "link": "https://www.analyticsinsight.net/news/google-gives-200-european-researchers-access-to-advanced-ai-models",
   "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "Griffiss Institute and AFRL/RI",
-  "program": "NSF supplement for graduate student intern at AFRL/RI, and AFRL/RI Fellowship senior track",
-  "category": "Nonprofit",
-  "deadline": "rolling",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A center-scale award for a large multi-investigator team.",
-  "eligibility": "",
-  "link": "https://www.griffissinstitute.org/information-institute/",
-  "first_seen": "2026-10-26"
  },
  {
   "sponsor": "IARPA",
@@ -2262,19 +2392,6 @@
   "first_seen": "2026-10-26"
  },
  {
-  "sponsor": "LLNL",
-  "program": "Faculty Mini Sabbatical Program",
-  "category": "Federal",
-  "deadline": "none stated",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A federal research call.",
-  "eligibility": "",
-  "link": "https://st.llnl.gov/about-us/AEO/university-collaborations",
-  "first_seen": "2026-10-26"
- },
- {
   "sponsor": "Lloyd's Register Foundation",
   "program": "NEST small grants",
   "category": "Foundation",
@@ -2317,10 +2434,10 @@
   "sponsor": "Natural Hazards Center",
   "program": "Health and Extreme Weather Quick Response Award",
   "category": "University",
-  "deadline": "rolling",
+  "deadline": "rolling until funds exhausted",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "$10K single investigator, up to $50K for interdisciplinary teams",
   "summary": "An internal university programme.",
   "eligibility": "",
   "link": "https://hazards.colorado.edu/health-and-extreme-weather-research/call-for-proposals-4",
@@ -2351,58 +2468,6 @@
   "eligibility": "",
   "link": "https://nebius.com/nebius-research-credits-program",
   "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "NIH NIA",
-  "program": "Precision Aging RFA-AG-26-022 (forecast)",
-  "category": "Federal",
-  "deadline": "TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "An NIH request for applications, one topic and a fixed pot.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/b19c89bb-baf4-4121-a24f-28891f9b1111",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "NIH NIA",
-  "program": "Digital Health ADRD U54 RFA-AG-27-002 (forecast)",
-  "category": "Federal",
-  "deadline": "TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "An NIH request for applications, one topic and a fixed pot.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/e4a95157-fd31-4a44-96ef-cfa0f95ec39c",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "NIH NIBIB",
-  "program": "Trailblazer R21 reissue FOR-EB-26-001 (forecast)",
-  "category": "Federal",
-  "deadline": "TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "An exploratory project of up to two years, no preliminary data expected.",
-  "eligibility": "",
-  "link": "https://simpler.grants.gov/opportunity/9f06c317-b398-4482-89b1-57bcf35363f3",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "NIH NIMHD SCHARE",
-  "program": "Whole Person Data Integration (reg 2026-11-23), Digital Twins and Synthetic Data (reg 2027-02-19), Smart Devices and Sensing (reg 2026-12-18)",
-  "category": "Federal",
-  "deadline": "see dates",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A federal research call.",
-  "eligibility": "",
-  "link": "https://www.nih.gov/challenges",
-  "first_seen": "2026-10-27"
  },
  {
   "sponsor": "NSF",
@@ -2515,24 +2580,11 @@
   "deadline": "anytime",
   "next_deadline": "",
   "status": "rolling",
-  "award": "From $300K",
+  "award": "Not stated (range of budgets, up to 5 years encouraged)",
   "summary": "An NSF solicitation with its own topic and deadline.",
   "eligibility": "",
   "link": "https://simpler.grants.gov/opportunity/a98d65b7-8333-4bdc-b123-39f2f7f84ca3",
   "first_seen": "2026-10-23"
- },
- {
-  "sponsor": "NSF TIP and UIDP",
-  "program": "Industry-Integrated PhD Scholars NSF 2624416",
-  "category": "Federal",
-  "deadline": "rolling",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A federal research call.",
-  "eligibility": "",
-  "link": "https://uidp.org/i-phd-scholars/",
-  "first_seen": "2026-11-06"
  },
  {
   "sponsor": "NYS and SUNY",
@@ -2567,7 +2619,7 @@
   "deadline": "rolling",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "$10K to $900K for up to 24 months (ideal $50K to $200K, 6 to 12 months)",
   "summary": "",
   "eligibility": "",
   "link": "https://www.opentech.fund/funds/internet-freedom-fund/",
@@ -2603,10 +2655,10 @@
   "sponsor": "Oticon Foundation",
   "program": "research grants (unverified)",
   "category": "Foundation",
-  "deadline": "rolling",
+  "deadline": "rolling (William Demant Fonden, PhD stipends typically 12-01)",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "Not stated, grant size varies",
   "summary": "A private foundation grant.",
   "eligibility": "",
   "link": "https://www.williamdemantfonden.dk/how-to-apply",
@@ -2616,7 +2668,7 @@
   "sponsor": "Paradigm 3",
   "program": "Research Fund",
   "category": "Nonprofit",
-  "deadline": "rolling",
+  "deadline": "rolling (email inquiry)",
   "next_deadline": "",
   "status": "rolling",
   "award": "",
@@ -2665,10 +2717,23 @@
   "first_seen": "2026-11-13"
  },
  {
+  "sponsor": "Salesforce AI Research",
+  "program": "Academic grants (blog 2026-01-29, no open call)",
+  "category": "Industry",
+  "deadline": "not stated",
+  "next_deadline": "",
+  "status": "rolling",
+  "award": "Unverified",
+  "summary": "An open call, with the funder setting the topic.",
+  "eligibility": "",
+  "link": "https://www.salesforce.com/blog/ai-research-academic-grants/",
+  "first_seen": "2026-12-25"
+ },
+ {
   "sponsor": "Schmidt Sciences",
   "program": "AI Interpretability program (no RFP yet)",
   "category": "Nonprofit",
-  "deadline": "none",
+  "deadline": "none (no open call, inquiries by email)",
   "next_deadline": "",
   "status": "rolling",
   "award": "",
@@ -2684,7 +2749,7 @@
   "deadline": "not stated",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "EDA software licenses through Higher Education Program, no cash amount stated",
   "summary": "A company programme.",
   "eligibility": "",
   "link": "https://www.siemens.com/en-us/company/academic-future-workforce/educators/eda-higher-education-software/",
@@ -2736,7 +2801,7 @@
   "deadline": "rolling LOI",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "Not stated (flexible, no assumed level), up to 5 years, indirect capped at 20 percent",
   "summary": "A private foundation grant.",
   "eligibility": "",
   "link": "https://www.simonsfoundation.org/funding-opportunities/",
@@ -2756,23 +2821,10 @@
   "first_seen": "2026-11-20"
  },
  {
-  "sponsor": "Survival and Flourishing Fund",
-  "program": "Rolling Application (Speculation Grants)",
-  "category": "",
-  "deadline": "rolling",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "",
-  "eligibility": "",
-  "link": "https://survivalandflourishing.fund/2026/application",
-  "first_seen": "2026-11-02"
- },
- {
   "sponsor": "Teach Access",
   "program": "Faculty Grants",
   "category": "Nonprofit",
-  "deadline": "not stated",
+  "deadline": "not stated on FAQ",
   "next_deadline": "",
   "status": "rolling",
   "award": "",
@@ -2792,19 +2844,6 @@
   "summary": "A company programme.",
   "eligibility": "",
   "link": "https://thinkingmachines.ai/news/tinker-research-and-teaching-grants/",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "Unconventional AI",
-  "program": "Unconventional Grant (2026 closed)",
-  "category": "Industry",
-  "deadline": "next cycle TBD",
-  "next_deadline": "",
-  "status": "rolling",
-  "award": "",
-  "summary": "A company programme.",
-  "eligibility": "",
-  "link": "https://unconv.ai/grant/",
   "first_seen": "2026-10-14"
  },
  {
@@ -2834,6 +2873,32 @@
   "first_seen": "2026-12-18"
  },
  {
+  "sponsor": "various",
+  "program": "NEW low fit batch: IES Education Evidence Hubs 84.305E and Special Education Evidence Hubs 84.324E (2027-03-04, up to $7.5M), DOT Drone Infrastructure Inspection Grants DOT-HASS-FY26-DIIG (2027-02-19, governments only), NASA ESI SmallSat NNH26ZTR001N-26ESI-B8 (2027-01-19), ACL AoA forecasts HHS-2027-ACL-AOA-CGPS-0024 and PPUC-0069, SAMHSA forecasts, DARPA ESCAPE Proposers Day DARPA-SN-27-26, NIH RFA-MD-27-001, RFA-AI-28-007, RFA-AI-28-030, RFA-HD-28-007, RFA-OD-27-007, RFA-MD-28-001, PAR-28-064, PAR-28-044, RFA-AA-28-008 to 010, RFA-CA-28-007 and 008, RFA-DA-28-015, NYS OMH MH263046",
+  "category": "",
+  "deadline": "various",
+  "next_deadline": "",
+  "status": "rolling",
+  "award": "Various",
+  "summary": "A center-scale award for a large multi-investigator team.",
+  "eligibility": "",
+  "link": "https://www.grants.gov/",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "sponsor": "various",
+  "program": "OLD first seen low fit batch: NSF DRMS PD-23-1321 (2027-01-19), NSF MMS 19-575 (2027-01-28), NSF SL-AI PD-19-127Y (2027-02-10), NSF NCSES 24-587 (2027-01-19), CLIR Recordings at Risk (LOI 2027-02-23), Packard Fellowships 2027, Regeneron Prize 2027, ISPA Inspection Prize, ARIA Accelerated Adaptation evaluation partner (2027-01-07), UKRI Explainable AI (unverified), AAO-HNSF Lilly hearing loss grant, NYSERDA PON 6189, 6225, 6256 and RFP 6157, AFRL RI Aerial Layer Networking BAA FA8750-23-S-7002 (unverified, rolling to 2027-09-30), SmartPilot Agentic-KG Challenge",
+  "category": "Federal",
+  "deadline": "various",
+  "next_deadline": "",
+  "status": "rolling",
+  "award": "Various",
+  "summary": "A standing call across the office's whole portfolio, white paper first.",
+  "eligibility": "",
+  "link": "https://www.nsf.gov/",
+  "first_seen": "2026-12-25"
+ },
+ {
   "sponsor": "WS Audiology ORCA Labs",
   "program": "Sound Preference Grant (OLD, about 2026-07, unverified, no official page found)",
   "category": "Industry",
@@ -2853,7 +2918,7 @@
   "deadline": "rolling",
   "next_deadline": "",
   "status": "rolling",
-  "award": "",
+  "award": "Up to $1,000 GPU credits",
   "summary": "An allocation of compute or model access rather than money.",
   "eligibility": "",
   "link": "https://www.yottalabs.ai/post/research-credits-update",
@@ -3040,32 +3105,6 @@
   "eligibility": "",
   "link": "https://www.amazon.science/research-awards/call-for-proposals",
   "first_seen": "2026-10-09"
- },
- {
-  "sponsor": "AMD",
-  "program": "AI and HPC Cluster allocation",
-  "category": "Industry",
-  "deadline": "2026-11-15",
-  "next_deadline": "",
-  "status": "closed",
-  "award": "",
-  "summary": "An allocation of compute or model access rather than money.",
-  "eligibility": "",
-  "link": "https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "Anthropic",
-  "program": "AI for Science API credits",
-  "category": "Industry",
-  "deadline": "monthly review 2026-11-02",
-  "next_deadline": "",
-  "status": "closed",
-  "award": "",
-  "summary": "An allocation of compute or model access rather than money.",
-  "eligibility": "",
-  "link": "https://support.claude.com/en/articles/11199177-anthropics-ai-for-science-program",
-  "first_seen": "2026-10-14"
  },
  {
   "sponsor": "Anthropic",
@@ -3277,6 +3316,19 @@
  },
  {
   "sponsor": "ARPA-H",
+  "program": "ASCENT-IBO ARPA-H-SN-26-158 (unverified)",
+  "category": "Federal",
+  "deadline": "closed (solution summary 2026-10-15)",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "A federal research call.",
+  "eligibility": "",
+  "link": "https://arpa-h.gov/explore-funding/initiatives-and-sprints/ascent-ibo/faqs",
+  "first_seen": "2026-10-16"
+ },
+ {
+  "sponsor": "ARPA-H",
   "program": "TIGAR ARPA-H-SOL-26-144",
   "category": "Federal",
   "deadline": "CLOSED",
@@ -3380,6 +3432,19 @@
   "first_seen": "2026-10-14"
  },
  {
+  "sponsor": "Coefficient Giving",
+  "program": "Navigating Transformative AI rolling funds (Technical AI Safety RFP closed)",
+  "category": "Nonprofit",
+  "deadline": "rolling (capacity building RFP), technical AI safety RFP none open, governance RFP closed 2026-01-25",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Not stated for capacity RFP (governance RFP typical first grant $200K to $2M per year, 1 to 2 years)",
+  "summary": "An open call, with the funder setting the topic.",
+  "eligibility": "",
+  "link": "https://coefficientgiving.org/funds/navigating-transformative-ai/",
+  "first_seen": "2026-10-16"
+ },
+ {
   "sponsor": "Cohere Labs",
   "program": "Catalyst Grants",
   "category": "Industry",
@@ -3429,19 +3494,6 @@
   "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
   "eligibility": "",
   "link": "https://www.darpa.mil/research/programs/firefox",
-  "first_seen": "2026-10-14"
- },
- {
-  "sponsor": "DARPA",
-  "program": "YFA 2027 (not yet posted)",
-  "category": "Federal",
-  "deadline": "2026-11-06 (unverified)",
-  "next_deadline": "",
-  "status": "closed",
-  "award": "",
-  "summary": "A DARPA programme call, narrow in scope and run to its own schedule.",
-  "eligibility": "",
-  "link": "https://www.darpa.mil/work-with-us/for-universities/young-faculty-award",
   "first_seen": "2026-10-14"
  },
  {
@@ -3653,19 +3705,6 @@
   "first_seen": "2026-11-13"
  },
  {
-  "sponsor": "DOE SC",
-  "program": "Genesis Mission Graduate Fellowship DE-FOA-0003673",
-  "category": "Federal",
-  "deadline": "LOI 2026-11-09",
-  "next_deadline": "",
-  "status": "closed",
-  "award": "Up to $20M",
-  "summary": "Supports a named individual rather than a project.",
-  "eligibility": "",
-  "link": "https://science.osti.gov/grants/FOAs/FOAs/2027/DE-FOA-0003673",
-  "first_seen": "2026-10-09"
- },
- {
   "sponsor": "DOJ NIJ",
   "program": "Elder Abuse O-NIJ-2026-172804, Gangs O-NIJ-2026-172806, Drones O-NIJ-2026-172805",
   "category": "",
@@ -3742,6 +3781,32 @@
   "eligibility": "",
   "link": "https://simpler.grants.gov/opportunity/ee52200b-bc1d-4e98-be9c-60992d1d8836",
   "first_seen": "2026-10-23"
+ },
+ {
+  "sponsor": "Empire AI",
+  "program": "next compute allocation RFP (expected)",
+  "category": "University",
+  "deadline": "closed (early 2026 round), next allocation RFP expected, not announced",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Compute service units, amount not stated",
+  "summary": "An allocation of compute or model access rather than money.",
+  "eligibility": "",
+  "link": "https://docs.ccr.buffalo.edu/en/latest/howto/empireai/",
+  "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "FNIH",
+  "program": "Music as Medicine (2026 closed)",
+  "category": "Foundation",
+  "deadline": "closed (2026 nominations), next cycle TBD",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$100K for 1 year, possible second year at same level",
+  "summary": "A private foundation grant.",
+  "eligibility": "",
+  "link": "https://fnih.org/our-programs/powering-science/music-as-medicine/",
+  "first_seen": "2026-10-14"
  },
  {
   "sponsor": "Foresight Institute",
@@ -3846,19 +3911,6 @@
   "eligibility": "",
   "link": "https://humanityai.ai/open-call/",
   "first_seen": "2026-10-09"
- },
- {
-  "sponsor": "Humboldt",
-  "program": "Research Fellowship experienced",
-  "category": "Foundation",
-  "deadline": "opens 2026-11-15",
-  "next_deadline": "",
-  "status": "closed",
-  "award": "",
-  "summary": "Supports a named individual rather than a project.",
-  "eligibility": "",
-  "link": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
-  "first_seen": "2026-10-14"
  },
  {
   "sponsor": "IBM and partners",
@@ -4235,6 +4287,45 @@
   "summary": "An NIH request for applications, one topic and a fixed pot.",
   "eligibility": "",
   "link": "https://simpler.grants.gov/opportunity/c223b7bc-1da4-4533-a09f-d35659e6d29b",
+  "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "NIH NIA",
+  "program": "Precision Aging RFA-AG-26-022 (forecast)",
+  "category": "Federal",
+  "deadline": "forecast, est. due 2026-10-06 passed, NOFO not posted",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Not stated (forecast)",
+  "summary": "An NIH request for applications, one topic and a fixed pot.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/b19c89bb-baf4-4121-a24f-28891f9b1111",
+  "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "NIH NIA",
+  "program": "Digital Health ADRD U54 RFA-AG-27-002 (forecast)",
+  "category": "Federal",
+  "deadline": "forecast, est. due 2026-05-25 passed, NOFO not posted",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Not stated (forecast)",
+  "summary": "An NIH request for applications, one topic and a fixed pot.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/e4a95157-fd31-4a44-96ef-cfa0f95ec39c",
+  "first_seen": "2026-10-14"
+ },
+ {
+  "sponsor": "NIH NIBIB",
+  "program": "Trailblazer R21 reissue FOR-EB-26-001 (forecast)",
+  "category": "Federal",
+  "deadline": "closed (PAR-27-120 archived 2026-10-27, reissue not posted)",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Not stated on grants.gov",
+  "summary": "An exploratory project of up to two years, no preliminary data expected.",
+  "eligibility": "",
+  "link": "https://simpler.grants.gov/opportunity/9f06c317-b398-4482-89b1-57bcf35363f3",
   "first_seen": "2026-10-14"
  },
  {
@@ -4719,6 +4810,19 @@
   "first_seen": "2026-10-16"
  },
  {
+  "sponsor": "Renaissance Philanthropy",
+  "program": "Open Source for Science Fund, Open Source for the Life Sciences (closed 2026-07-21, next call TBD)",
+  "category": "Nonprofit",
+  "deadline": "closed",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "Track 1 up to $250K over 2 years, Track 2 up to $1M over 2 years",
+  "summary": "A nonprofit grant.",
+  "eligibility": "",
+  "link": "https://os4science.org/funding_opportunity/os4ls/",
+  "first_seen": "2026-12-25"
+ },
+ {
   "sponsor": "Research!America",
   "program": "Public Engagement Content Awards and Civic Engagement Microgrants",
   "category": "Nonprofit",
@@ -4810,6 +4914,19 @@
   "first_seen": "2026-10-09"
  },
  {
+  "sponsor": "Survival and Flourishing Fund",
+  "program": "Rolling Application (Speculation Grants)",
+  "category": "",
+  "deadline": "rolling application open (2026 S-Process main round closed 2026-04-22, late applications roll to next round)",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "",
+  "summary": "",
+  "eligibility": "",
+  "link": "https://survivalandflourishing.fund/2026/application",
+  "first_seen": "2026-11-02"
+ },
+ {
   "sponsor": "Treasury",
   "program": "RESTORE COE GR-RCE-25-001 (Gulf states only)",
   "category": "",
@@ -4821,6 +4938,19 @@
   "eligibility": "",
   "link": "https://simpler.grants.gov/search?query=GR-RCE-25-001",
   "first_seen": "2026-10-16"
+ },
+ {
+  "sponsor": "Unconventional AI",
+  "program": "Unconventional Grant (2026 closed)",
+  "category": "Industry",
+  "deadline": "closed (2026 cycle ended, pre-proposal was 2026-05-15), next cycle TBD",
+  "next_deadline": "",
+  "status": "closed",
+  "award": "$100K unrestricted gift for 1 year, up to 5 awards",
+  "summary": "A company programme.",
+  "eligibility": "",
+  "link": "https://unconv.ai/grant/",
+  "first_seen": "2026-10-14"
  },
  {
   "sponsor": "UR CTSI",
